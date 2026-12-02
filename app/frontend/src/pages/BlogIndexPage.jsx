@@ -5,6 +5,14 @@ const WHATSAPP_BASE = 'https://wa.me/919972577828?text=';
 
 const POSTS = [
   {
+    slug: '/blog-nios-vs-igcse-homeschool-india.html',
+    cat: 'Homeschooling',
+    title: 'NIOS vs IGCSE for Homeschooled Students in India: A Parent’s Guide',
+    excerpt: 'NIOS or IGCSE for a child who learns at home? Recognition, exams, flexibility and cost compared side by side, with the one catch private IGCSE candidates should know.',
+    date: '2 Dec 2026',
+    read: '8 min read',
+  },
+  {
     slug: '/blog-questions-after-school.html',
     cat: 'Parent Guide',
     title: 'Stop Asking “How Was School?” 7 Questions That Get Children Talking',

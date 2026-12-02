@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useDocumentHead } from '../lib/useDocumentHead';
 import RegisterFormWizard from '../components/RegisterFormWizard';
-import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, COUNTRY_PAGES, CITY_PAGES } from '../data/tuitionLandingPages';
+import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, COUNTRY_PAGES, CITY_PAGES, HOMESCHOOL_PAGES } from '../data/tuitionLandingPages';
 import { TUITION_PAGE_FAQS, buildTuitionFaqJsonLd } from '../data/tuitionPageFaqs';
 import { CITY_PAGE_DETAILS } from '../data/cityPageDetails';
 import { CITY_PAGE_FAQS } from '../data/cityPageFaqs';
@@ -12,6 +12,7 @@ const CATEGORY_LABEL = {
   subject: 'Explore by subject',
   country: 'Explore by country',
   city: 'Explore by city',
+  homeschool: 'For homeschooling families',
 };
 
 const RELATED_BLOG_POSTS = {
@@ -33,6 +34,11 @@ const RELATED_BLOG_POSTS = {
   'online-tuition-class-6': [{ to: '/class-5-6-fractions-decimals-worksheet', label: 'Free fractions and decimals worksheet' }, { to: '/class-6-7-integers-bodmas-worksheet', label: 'Free integers and BODMAS worksheet' }],
   'online-tuition-class-7': [{ to: '/class-6-7-integers-bodmas-worksheet', label: 'Free integers and BODMAS worksheet' }, { to: '/class-7-8-linear-equations-worksheet', label: 'Free linear equations worksheet' }],
   'online-tuition-class-8': [{ to: '/class-7-8-linear-equations-worksheet', label: 'Free linear equations worksheet' }, { to: '/class-5-8-verb-collocations-worksheet', label: 'Free make, do, have, take worksheet' }],
+  'homeschool-math-tutor-india': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }, { to: '/blog-choosing-online-math-tutor.html', label: 'How to Choose the Right Online Math Tutor for Your Child' }, { to: '/worksheets', label: 'Free printable worksheets for Classes 1–10' }],
+  'nios-class-10-math-online-classes': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }, { to: '/class-10-quadratic-equations-worksheet', label: 'Free Class 10 quadratic equations worksheet' }, { to: '/class-10-trigonometry-worksheet', label: 'Free Class 10 trigonometry worksheet' }],
+  'morning-online-tuition-homeschool': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }, { to: '/worksheets', label: 'Free printable worksheets for Classes 1–10' }],
+  'gcse-online-tuition': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }],
+  'cambridge-online-tuition': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }],
   'online-tuition-bengaluru': [{ to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }],
 };
 
@@ -168,6 +174,7 @@ export default function TuitionLandingPage({ data }) {
           <RelatedLinks label={CATEGORY_LABEL.subject} items={SUBJECT_PAGES} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.country} items={COUNTRY_PAGES} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.city} items={CITY_PAGES} currentSlug={slug} />
+          <RelatedLinks label={CATEGORY_LABEL.homeschool} items={HOMESCHOOL_PAGES} currentSlug={slug} />
         </div>
       </div>
     </main>

@@ -54,6 +54,7 @@ const BLOG = {
   '/blog-english-grammar-basics.html': 'BlogEnglishGrammarBasicsPage.jsx',
   '/blog-questions-after-school.html': 'BlogQuestionsAfterSchoolPage.jsx',
   '/blog-learning-gap-signs.html': 'BlogLearningGapSignsPage.jsx',
+  '/blog-nios-vs-igcse-homeschool-india.html': 'BlogNiosVsIgcsePage.jsx',
   '/blog-kannada-reading-tips.html': 'BlogKannadaReadingTipsPage.jsx',
   '/blog-cbse-icse-state-board-kannada-hindi.html': 'BlogCbseIcseStateBoardPage.jsx',
   '/blog-choosing-online-math-tutor.html': 'BlogChoosingMathTutorPage.jsx',

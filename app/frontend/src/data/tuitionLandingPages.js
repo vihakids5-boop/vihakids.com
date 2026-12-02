@@ -991,4 +991,109 @@ export const CITY_PAGES = [
   },
 ];
 
-export const ALL_TUITION_PAGES = [...BOARD_PAGES, ...CLASS_PAGES, ...SUBJECT_PAGES, ...COUNTRY_PAGES, ...CITY_PAGES];
+// Pages for families who teach at home (homeschooling, open schooling) and
+// want a tutor for one subject or a daytime slot. Keep the claims modest: the
+// tutor teaches from the family's own books; NIOS is new for us (owner,
+// 2026-12-02), so nothing here claims past NIOS results. Daytime slots depend
+// on the tutor and are confirmed after the demo.
+export const HOMESCHOOL_PAGES = [
+  {
+    slug: 'homeschool-math-tutor-india',
+    category: 'homeschool',
+    navLabel: 'Math tutor for homeschoolers',
+    metaTitle: '1-on-1 Online Math Tutor for Homeschoolers in India',
+    metaDescription: 'Live 1-on-1 online Math classes for homeschooled children in India, Classes 1–10, taught from the books your family already uses. Free 30-minute demo.',
+    eyebrow: 'Homeschooling · Math · Classes 1–10',
+    h1: '1-on-1 Online Math Tutor for Homeschoolers in India',
+    lead: 'A patient Math tutor for the one subject many homeschooling parents would rather not teach alone — live, one child at a time, from the books you already use.',
+    paragraphs: [
+      'Vihakids teaches live, one-on-one online Math classes for homeschooled children in India from Class 1 to Class 10 level. The tutor works from whatever your family follows — NCERT, a Cambridge or IGCSE coursebook, NIOS study material, or a curriculum you have put together yourself — and at the level your child is actually at, which is often different from their age.',
+      'Homeschooling families usually come to us for one of three reasons: Math has reached a point where a parent no longer feels sure of the method, a child has raced ahead and needs someone to keep up with them, or an exam such as NIOS or IGCSE is on the horizon and the family wants steady, structured practice. In each case the parent stays in charge of the plan. The tutor teaches, sets a little practice, and tells you plainly what went well and what needs more time.',
+    ],
+    highlights: [
+      'One tutor, one child, live on a simple video link — no batch to keep pace with',
+      'Taught from your own books and plan, not a fixed Vihakids syllabus',
+      'Starts at your child\'s real level, whether that is behind or ahead of their age',
+      'Short written feedback to the parent after classes, so you always know where things stand',
+    ],
+    snapshot: {
+      heading: 'Homeschool Math tuition at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
+        ['Levels', 'Class 1 to Class 10 level, placed by what your child can do rather than by age'],
+        ['Books', 'Your choice: NCERT, Cambridge or IGCSE coursebooks, NIOS study material, or your own curriculum'],
+        ['Topics', 'From number sense, tables and fractions to algebra, geometry, trigonometry and statistics'],
+        ['Timings', 'Early morning, evening and weekend slots. Weekday daytime slots are possible with some tutors and are confirmed after the demo.'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly per subject. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, on a topic from the book your child is using now'],
+      ],
+    },
+  },
+  {
+    slug: 'nios-class-10-math-online-classes',
+    category: 'homeschool',
+    navLabel: 'NIOS Class 10 Math',
+    metaTitle: 'Online NIOS Class 10 Math Foundation Classes | Vihakids',
+    metaDescription: 'Live 1-on-1 online Math classes for NIOS Secondary (Class 10) learners: foundations first, then the NIOS Mathematics study material. Free 30-minute demo.',
+    eyebrow: 'NIOS Secondary · Mathematics',
+    h1: 'Online NIOS Class 10 Math Foundation Classes',
+    lead: 'One-on-one Math for NIOS Secondary learners who need the basics made firm before the exam — taught from the NIOS study material, at the learner\'s own pace.',
+    paragraphs: [
+      'Vihakids offers live, one-on-one online Math classes for learners preparing for the NIOS Secondary (Class 10) Mathematics course. Many NIOS learners study without a daily classroom, so small gaps in fractions, integers or basic algebra can sit unnoticed for years. We start by finding those gaps and fixing them, then work through the NIOS Mathematics study material lesson by lesson.',
+      'To be straightforward: NIOS is a new syllabus for Vihakids. Our tutors already teach Class 9 and 10 Math for CBSE, ICSE and State Board, and the Class 10 topics — algebra, geometry, mensuration, trigonometry and statistics — are largely the same ground. Your child\'s tutor teaches from the learner\'s own NIOS books and practice questions. Registration, exam dates, assignments and fees are handled by NIOS itself, so please confirm those on nios.ac.in.',
+    ],
+    highlights: [
+      'Foundations first: the Class 6 to 8 basics that Class 10 Math depends on',
+      'Taught from the learner\'s own NIOS Mathematics study material',
+      'One tutor, one learner — questions are welcome at every step',
+      'Pace set by the learner and the exam session the family is aiming for',
+    ],
+    snapshot: {
+      heading: 'NIOS Class 10 Math classes at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one learner) on a simple video link. No app to install.'],
+        ['Who it is for', 'Learners registered, or planning to register, for NIOS Secondary (Class 10) Mathematics'],
+        ['Starting point', 'A short check of fractions, integers, ratios and basic algebra, then a plan built around the gaps'],
+        ['Topics', 'Algebra, commercial mathematics, geometry, mensuration, trigonometry and statistics, following the NIOS study material'],
+        ['What we do not do', 'NIOS admission, exam registration and assignment submission stay with the family and NIOS'],
+        ['Timings', 'Early morning, evening and weekend slots. Weekday daytime slots are possible with some tutors and are confirmed after the demo.'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly per subject. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, on a lesson from the learner\'s NIOS Mathematics book'],
+      ],
+    },
+  },
+  {
+    slug: 'morning-online-tuition-homeschool',
+    category: 'homeschool',
+    navLabel: 'Morning tuition for homeschoolers',
+    metaTitle: 'Flexible Morning Online Tuition for Homeschooling Kids',
+    metaDescription: 'Morning online tuition for homeschooled children: live 1-on-1 classes in English, Hindi, Math, Science and Kannada at times that fit your day. Free demo.',
+    eyebrow: 'Homeschooling · Flexible timings',
+    h1: 'Flexible Morning Online Tuition for Homeschooling Kids',
+    lead: 'Homeschooled children are often at their best in the morning. We try to fit a live, one-on-one class into the part of the day your family actually uses for learning.',
+    paragraphs: [
+      'Vihakids offers live, one-on-one online tuition for homeschooled children in English, Hindi, Math, Science and Kannada, at Class 1 to Class 10 level. Most tuition is built around the school day and only runs in the evening. A family that learns at home usually wants the opposite: a fixed class in the morning, with afternoons free for projects, sport or rest.',
+      'Early-morning slots are available with most of our tutors. Later weekday morning and daytime slots depend on the tutor, because many also teach after-school students — so we do not promise a particular hour on this page. Tell us the times that suit you when you book the free demo, and we will confirm on WhatsApp what we can offer before you decide anything.',
+    ],
+    highlights: [
+      'A fixed weekly slot that stays yours once it is agreed',
+      'One tutor, one child, so the class moves at your child\'s pace',
+      'Taught from the books and plan your family already follows',
+      'Five subjects available, so one or two can be handed over while you teach the rest',
+    ],
+    snapshot: {
+      heading: 'Morning tuition for homeschoolers at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
+        ['Subjects', 'English, Hindi, Math, Science and Kannada'],
+        ['Levels', 'Class 1 to Class 10 level'],
+        ['Morning slots', 'Early morning with most tutors. Later weekday morning and daytime slots depend on the tutor and are confirmed after the demo.'],
+        ['Other timings', 'Evenings and weekends are also available'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly per subject. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, at a time that suits you, on your child\'s own book'],
+      ],
+    },
+  },
+];
+
+export const ALL_TUITION_PAGES = [...BOARD_PAGES, ...CLASS_PAGES, ...SUBJECT_PAGES, ...COUNTRY_PAGES, ...CITY_PAGES, ...HOMESCHOOL_PAGES];

@@ -151,6 +151,84 @@ export const TUITION_PAGE_FAQS = {
       a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
     },
   ],
+  'homeschool-math-tutor-india': [
+    {
+      q: 'Do you teach homeschooled children, or only school students?',
+      a: 'Both. Vihakids teaches live 1-on-1 online Math classes for homeschooled children in India at Class 1 to Class 10 level. The tutor follows the books and plan your family uses rather than a school timetable.',
+    },
+    {
+      q: 'Which Math curriculum do you follow for homeschoolers?',
+      a: 'Yours. The tutor teaches from the books your child already uses: NCERT, a Cambridge or IGCSE coursebook, NIOS study material, or a curriculum you have chosen yourself. If you have not chosen one yet, NCERT is a sound, low-cost default for Classes 1 to 10, and the tutor can suggest a starting chapter after the demo.',
+    },
+    {
+      q: 'My child is ahead in Math for their age. Can the tutor go faster?',
+      a: 'Yes. Classes are one-on-one, so the level is set by what your child can do, not by age or class. A child who is two years ahead is taught two years ahead; a child with gaps goes back to fix them first.',
+    },
+    {
+      q: 'Can classes happen during the day?',
+      a: 'Early-morning, evening and weekend slots are available. Weekday daytime slots are possible with some tutors, so we confirm the exact time on WhatsApp after the free demo rather than promise it in advance.',
+    },
+    {
+      q: 'Will the tutor help us prepare for NIOS or IGCSE Math exams?',
+      a: 'Yes, by teaching the content and practising exam-style questions from your child’s own material. Exam registration, dates and fees are handled by NIOS or by the Cambridge school where your child is entered, not by Vihakids.',
+    },
+    {
+      q: 'Can I try a class before deciding?',
+      a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
+    },
+  ],
+  'nios-class-10-math-online-classes': [
+    {
+      q: 'Do you teach NIOS Class 10 Mathematics?',
+      a: 'Yes, as one-on-one online classes taught from the learner’s own NIOS Mathematics study material. NIOS is a new syllabus for Vihakids; our tutors already teach Class 9 and 10 Math for CBSE, ICSE and State Board, which covers largely the same topics.',
+    },
+    {
+      q: 'What does “foundation classes” mean here?',
+      a: 'It means the tutor first checks and repairs the basics that Class 10 Math depends on — fractions, integers, ratios, simple equations — before moving through the NIOS lessons. Most learners who struggle at this level are held back by one or two of these earlier topics.',
+    },
+    {
+      q: 'Do you help with NIOS admission, assignments or exam registration?',
+      a: 'No. Admission, Tutor Marked Assignments, exam registration and fees are between the learner and NIOS. We teach the Mathematics and practise questions. For current rules and dates, please check nios.ac.in.',
+    },
+    {
+      q: 'How long before the exam should classes start?',
+      a: 'It depends on the starting level, which the free demo helps to judge. A learner with firm basics needs less time than one who is rebuilding from Class 6 or 7 topics, so starting early gives the most room.',
+    },
+    {
+      q: 'Are classes available in the daytime for NIOS learners?',
+      a: 'Early-morning, evening and weekend slots are available. Weekday daytime slots are possible with some tutors and are confirmed on WhatsApp after the free demo.',
+    },
+    {
+      q: 'Can I try a class before deciding?',
+      a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
+    },
+  ],
+  'morning-online-tuition-homeschool': [
+    {
+      q: 'What morning timings are available?',
+      a: 'Early-morning slots are available with most Vihakids tutors. Later weekday morning and daytime slots depend on the tutor, so we confirm the exact time on WhatsApp after the free demo instead of promising a fixed hour here.',
+    },
+    {
+      q: 'Which subjects can a homeschooled child take?',
+      a: 'English, Hindi, Math, Science and Kannada, at Class 1 to Class 10 level. Many homeschooling families hand over one or two subjects and teach the rest themselves.',
+    },
+    {
+      q: 'Does the slot stay the same every week?',
+      a: 'Yes. Once days and times are agreed, the slot stays yours. If you need to move a class, tell the tutor in advance on WhatsApp and it is rescheduled.',
+    },
+    {
+      q: 'Do you follow a fixed syllabus?',
+      a: 'No. The tutor teaches from the books and plan your family already follows, whether that is NCERT, Cambridge, NIOS material or your own curriculum.',
+    },
+    {
+      q: 'How many classes a month, and how is it billed?',
+      a: 'Usually 8 or more classes a month, with one monthly fee per subject, no registration fee and no long-term commitment. The fee depends on your child’s level, so we share it on WhatsApp after the free demo.',
+    },
+    {
+      q: 'Can I try a class before deciding?',
+      a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
+    },
+  ],
 };
 
 export function buildTuitionFaqJsonLd(faqs) {

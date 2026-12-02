@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, CITY_PAGES, COUNTRY_PAGES } from '../data/tuitionLandingPages';
+import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, CITY_PAGES, COUNTRY_PAGES, HOMESCHOOL_PAGES } from '../data/tuitionLandingPages';
 
 // Site-wide links to every tuition landing page, rendered in the footer of
 // every page. Google only reliably crawls pages the site itself links to; the
@@ -13,6 +13,7 @@ const GROUPS = [
   { heading: 'Tuition by subject', pages: SUBJECT_PAGES.map((p) => ({ slug: p.slug, label: p.subject })) },
   { heading: 'Tuition by city', pages: CITY_PAGES.map((p) => ({ slug: p.slug, label: p.city })) },
   { heading: 'Indian families abroad', pages: COUNTRY_PAGES.map((p) => ({ slug: p.slug, label: p.country })) },
+  { heading: 'Homeschooling', pages: HOMESCHOOL_PAGES.map((p) => ({ slug: p.slug, label: p.navLabel })) },
 ];
 
 export default function FooterLinks() {

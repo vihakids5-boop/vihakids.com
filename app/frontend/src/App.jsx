@@ -35,6 +35,7 @@ const BlogExamStressConfidencePage = lazyWithReload(() => import('./pages/blog/B
 const BlogEnglishGrammarBasicsPage = lazyWithReload(() => import('./pages/blog/BlogEnglishGrammarBasicsPage'));
 const BlogQuestionsAfterSchoolPage = lazyWithReload(() => import('./pages/blog/BlogQuestionsAfterSchoolPage'));
 const BlogLearningGapSignsPage = lazyWithReload(() => import('./pages/blog/BlogLearningGapSignsPage'));
+const BlogNiosVsIgcsePage = lazyWithReload(() => import('./pages/blog/BlogNiosVsIgcsePage'));
 const KannadaAlphabetWorksheetPage = lazyWithReload(() => import('./pages/resources/KannadaAlphabetWorksheetPage'));
 const HindiVarnamalaWorksheetPage = lazyWithReload(() => import('./pages/resources/HindiVarnamalaWorksheetPage'));
 const EnglishAlphabetWorksheetPage = lazyWithReload(() => import('./pages/resources/EnglishAlphabetWorksheetPage'));
@@ -100,6 +101,7 @@ export default function App() {
           <Route path="/blog-english-grammar-basics.html" element={<BlogEnglishGrammarBasicsPage />} />
           <Route path="/blog-questions-after-school.html" element={<BlogQuestionsAfterSchoolPage />} />
           <Route path="/blog-learning-gap-signs.html" element={<BlogLearningGapSignsPage />} />
+          <Route path="/blog-nios-vs-igcse-homeschool-india.html" element={<BlogNiosVsIgcsePage />} />
           <Route path="/kannada-alphabet-tracing-worksheet" element={<KannadaAlphabetWorksheetPage />} />
           <Route path="/hindi-varnamala-tracing-worksheet" element={<HindiVarnamalaWorksheetPage />} />
           <Route path="/english-alphabet-tracing-worksheet" element={<EnglishAlphabetWorksheetPage />} />
