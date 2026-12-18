@@ -5,7 +5,7 @@ export const CHAT_TOOLS = [
   {
     name: 'create_registration',
     description:
-      "Register a child for a free Vihakids demo class. Only call this after you have collected all four fields below AND the parent has explicitly confirmed you should go ahead - never call it mid-conversation on a guess.",
+      "Register a child for a free Viha Kids demo class. Only call this after you have collected all four fields below AND the parent has explicitly confirmed you should go ahead - never call it mid-conversation on a guess.",
     input_schema: {
       type: 'object',
       properties: {

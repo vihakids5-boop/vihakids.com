@@ -5,5 +5,5 @@ const port = process.env.PORT || 4000;
 const app = createApp();
 
 app.listen(port, () => {
-  console.log(`Vihakids API listening on http://localhost:${port}`); // eslint-disable-line no-console
+  console.log(`Viha Kids API listening on http://localhost:${port}`); // eslint-disable-line no-console
 });
