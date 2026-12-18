@@ -100,7 +100,7 @@ export default function TeachForm() {
 
   return (
     <div className="hf-card">
-      <h2 className="hf-title">Apply to teach with Vihakids</h2>
+      <h2 className="hf-title">Apply to teach with Viha Kids</h2>
       <form noValidate onSubmit={handleSubmit}>
         <div className="hf-field">
           <label htmlFor="fullName">Full name</label>

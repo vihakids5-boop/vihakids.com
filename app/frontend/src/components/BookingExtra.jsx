@@ -36,8 +36,8 @@ export function TeachExtra() {
   return (
     <section className="booking-extra" aria-labelledby="booking-extra-title">
       <div className="wrap prose">
-        <h2 id="booking-extra-title">What teaching with Vihakids looks like</h2>
-        <p>Vihakids is a Bengaluru-based online tuition service for Classes 1 to 10. Every class is live, and most are 1-on-1: one tutor and one child for the full session. Here is what the work involves, so you can decide whether it suits you before you apply.</p>
+        <h2 id="booking-extra-title">What teaching with Viha Kids looks like</h2>
+        <p>Viha Kids is a Bengaluru-based online tuition service for Classes 1 to 10. Every class is live, and most are 1-on-1: one tutor and one child for the full session. Here is what the work involves, so you can decide whether it suits you before you apply.</p>
         <ul>
           <li><strong>One child at a time.</strong> Our standard class is 1-on-1. We also run small batches of two to four children when a family asks for it, usually siblings or friends at the same level.</li>
           <li><strong>The child&rsquo;s own school textbook.</strong> You teach chapter by chapter from the book the child carries to school, whether CBSE, ICSE or State Board, so tuition and schoolwork stay in sync.</li>

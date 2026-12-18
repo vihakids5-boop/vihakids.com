@@ -10,8 +10,8 @@ export default function WhyBandSection() {
     <section className="why-band">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">Why Vihakids</span>
-          <h2>Why parents choose Vihakids, and why they stay</h2>
+          <span className="eyebrow">Why Viha Kids</span>
+          <h2>Why parents choose Viha Kids, and why they stay</h2>
         </div>
         <div className="why-list">
           {ITEMS.map((it) => (

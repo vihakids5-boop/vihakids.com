@@ -6,7 +6,7 @@ export default function BlogEnglishGrammarBasicsPage() {
       slug="/blog-english-grammar-basics.html"
       category="English"
       title="English Grammar Basics for Kids: Parts of Speech & Present Tense"
-      metaTitle="English Grammar Basics for Kids: Parts of Speech | Vihakids"
+      metaTitle="English Grammar Basics for Kids: Parts of Speech | Viha Kids"
       description="An easy reference for two grammar topics every child meets early: the 8 parts of speech and the four present tenses, with examples and common mistakes."
       meta="12 Sep 2026 · 7 min read"
       ctaHeading="Want a tutor who explains grammar this simply, every week?"

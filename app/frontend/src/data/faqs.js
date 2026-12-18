@@ -4,7 +4,7 @@
 // The questions come from reading what parents ask and complain about in
 // public reviews of online tuition platforms for Classes 1–10 (1-on-1 vs
 // batch, teacher changes, refunds, EMI pressure, sales calls, timing,
-// screen time, progress updates, etc.), answered the Vihakids way.
+// screen time, progress updates, etc.), answered the Viha Kids way.
 
 export const FAQ_GROUPS = [
   {
@@ -39,7 +39,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'Can I read reviews from other parents?',
-        a: 'Yes. Vihakids has a 5.0 rating on Google from parent reviews, and you can read them on our Google Business Profile before you book. We also share a few on our homepage. We do not pay for or write our own reviews.',
+        a: 'Yes. Viha Kids has a 5.0 rating on Google from parent reviews, and you can read them on our Google Business Profile before you book. We also share a few on our homepage. We do not pay for or write our own reviews.',
         link: { to: '/#reviews', label: 'Read parent reviews' },
       },
     ],
@@ -47,7 +47,7 @@ export const FAQ_GROUPS = [
   {
     id: 'classes-and-scheduling',
     title: 'Classes and scheduling',
-    intro: 'How a normal week of Vihakids tuition actually works.',
+    intro: 'How a normal week of Viha Kids tuition actually works.',
     faqs: [
       {
         q: 'How long is each class, and how many classes a month?',
@@ -68,7 +68,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'I worry about screen time. How do you manage it?',
-        a: 'A Vihakids class is active screen time — talking, reading aloud, writing in a notebook, solving on paper — not watching videos. Classes are limited to two or three sessions a week, homework is done on paper, not on an app, and we ask for a short break before class. Many parents find it replaces passive screen time rather than adding to it.',
+        a: 'A Viha Kids class is active screen time — talking, reading aloud, writing in a notebook, solving on paper — not watching videos. Classes are limited to two or three sessions a week, homework is done on paper, not on an app, and we ask for a short break before class. Many parents find it replaces passive screen time rather than adding to it.',
       },
       {
         q: 'What do we need at home? Do I have to install an app?',
@@ -100,7 +100,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'Do I have to take a loan or EMI to pay?',
-        a: 'Never. Fees are paid month by month, directly to Vihakids, by UPI or bank transfer. We do not partner with any loan company, we do not offer “EMI plans” and we will never ask you to sign a finance agreement. If a tuition provider ever asks you to, read the paperwork very carefully.',
+        a: 'Never. Fees are paid month by month, directly to Viha Kids, by UPI or bank transfer. We do not partner with any loan company, we do not offer “EMI plans” and we will never ask you to sign a finance agreement. If a tuition provider ever asks you to, read the paperwork very carefully.',
       },
       {
         q: 'What is your cancellation and refund policy?',
@@ -144,7 +144,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'How do you keep my child safe online?',
-        a: 'Classes are on a private video link shared only with you, a parent is welcome in every class, and tutors communicate with families through the Vihakids WhatsApp number, never through your child’s personal accounts. We collect only what we need to run the class — your name, WhatsApp number, and your child’s class and subjects — and never share it.',
+        a: 'Classes are on a private video link shared only with you, a parent is welcome in every class, and tutors communicate with families through the Viha Kids WhatsApp number, never through your child’s personal accounts. We collect only what we need to run the class — your name, WhatsApp number, and your child’s class and subjects — and never share it.',
         link: { to: '/privacy.html', label: 'Read our privacy policy' },
       },
       {
@@ -156,7 +156,7 @@ export const FAQ_GROUPS = [
   {
     id: 'where-we-teach',
     title: 'Where we teach',
-    intro: 'Vihakids is based in Bengaluru and teaches families everywhere.',
+    intro: 'Viha Kids is based in Bengaluru and teaches families everywhere.',
     faqs: [
       {
         q: 'Do you teach children outside Bengaluru?',

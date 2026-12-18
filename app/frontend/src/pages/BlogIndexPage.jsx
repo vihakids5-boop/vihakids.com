@@ -88,7 +88,7 @@ const POSTS = [
 
 export default function BlogIndexPage() {
   useDocumentHead({
-    title: 'Vihakids Blog | Guides for Parents, Classes 1–10',
+    title: 'Viha Kids Blog | Guides for Parents, Classes 1–10',
     description: 'Tips and guides for parents on helping children with English, Hindi, Math, Science and Kannada: reading confidence, board differences and choosing a tutor.',
   });
 
@@ -96,7 +96,7 @@ export default function BlogIndexPage() {
     <main id="top">
       <div className="wrap">
         <div className="page-head">
-          <span className="eyebrow">Vihakids Blog</span>
+          <span className="eyebrow">Viha Kids Blog</span>
           <h1>Tips for English, Hindi, Math, Science &amp; Kannada learning</h1>
           <p className="lead">Practical guides for parents across India — helping your child build reading confidence, understand board differences, and get the most out of tuition support.</p>
         </div>

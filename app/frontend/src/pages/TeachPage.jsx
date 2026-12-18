@@ -15,7 +15,7 @@ export default function TeachPage() {
   return (
     <BookingHeroLayout
       eyebrow="Are you a tutor?"
-      headline="Teach with Vihakids"
+      headline="Teach with Viha Kids"
       sub="We're always looking for patient, skilled English, Hindi, Math, Science and Kannada tutors for online classes — teach students from anywhere in India."
       trustItems={TRUST_ITEMS}
       below={<TeachExtra />}

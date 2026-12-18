@@ -81,7 +81,7 @@ export default function AdminPage() {
 
   const activeError = tab === 'registrations' ? reg.error : teach.error;
   const authError = activeError?.includes('Not authorized')
-    ? 'This account is not an admin for Vihakids.'
+    ? 'This account is not an admin for Viha Kids.'
     : activeError;
 
   const visibleReg = useMemo(
@@ -144,7 +144,7 @@ export default function AdminPage() {
       <div className="wrap">
         <div className="admin-topbar">
           <Link to="/" className="admin-back-link">&larr; Back to home</Link>
-          <strong>Vihakids Admin</strong>
+          <strong>Viha Kids Admin</strong>
           <button type="button" className="btn btn-ghost" onClick={() => signOut(auth)}>Sign out</button>
         </div>
 

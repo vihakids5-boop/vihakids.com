@@ -1,13 +1,13 @@
-# Vihakids
+# Viha Kids
 
-> Vihakids offers live, online, one-on-one and small-batch tuitions in English, Hindi, Mathematics, Science and Kannada for school students in 1st to 10th Standard, covering CBSE, ICSE and State Board syllabus. Headquartered in Bengaluru, India, and serving students across India and abroad.
+> Viha Kids offers live, online, one-on-one and small-batch tuitions in English, Hindi, Mathematics, Science and Kannada for school students in 1st to 10th Standard, covering CBSE, ICSE and State Board syllabus. Headquartered in Bengaluru, India, and serving students across India and abroad.
 
 ## Core pages
 
 - [Home](https://www.vihakids.com/): Overview, subjects, programs and free demo registration.
 - [Register](https://www.vihakids.com/register): Sign up for a free demo class.
-- [Teach with us](https://www.vihakids.com/teach): Apply to become a Vihakids tutor.
-- [About Us](https://www.vihakids.com/about.html): Who Vihakids is and how classes work.
+- [Teach with us](https://www.vihakids.com/teach): Apply to become a Viha Kids tutor.
+- [About Us](https://www.vihakids.com/about.html): Who Viha Kids is and how classes work.
 - [Blog](https://www.vihakids.com/blog.html): Articles on tuitions, boards and learning tips.
 - [Parent FAQ](https://www.vihakids.com/faq): Answers to the questions parents ask before choosing online tuition — class format, tutors, timings, fees, refunds, progress updates and safety.
 - [Fees](https://www.vihakids.com/fees): How fees work — one monthly fee per subject, 8 or more classes a month, no registration fee or annual contract. Amounts are shared after the free demo.
@@ -75,7 +75,7 @@
 ## Homeschooling and open schooling
 
 - [1-on-1 online Math tutor for homeschoolers in India](https://www.vihakids.com/homeschool-math-tutor-india): Live one-on-one Math classes for homeschooled children at Class 1 to 10 level, taught from the family's own books (NCERT, Cambridge/IGCSE, NIOS or their own curriculum).
-- [Online NIOS Class 10 Math foundation classes](https://www.vihakids.com/nios-class-10-math-online-classes): One-on-one Math for NIOS Secondary learners, foundations first, from the NIOS study material. Vihakids does not handle NIOS admission or exam registration.
+- [Online NIOS Class 10 Math foundation classes](https://www.vihakids.com/nios-class-10-math-online-classes): One-on-one Math for NIOS Secondary learners, foundations first, from the NIOS study material. Viha Kids does not handle NIOS admission or exam registration.
 - [Flexible morning online tuition for homeschooling kids](https://www.vihakids.com/morning-online-tuition-homeschool): Early-morning slots with most tutors; weekday daytime slots depend on the tutor and are confirmed after the free demo.
 
 ## Guides for parents (blog)

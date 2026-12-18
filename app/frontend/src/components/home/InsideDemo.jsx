@@ -57,7 +57,7 @@ export default function InsideDemo() {
 
         <div className="v3-head v3-head-facts">
           <p className="v3-eyebrow">The answers parents ask for first</p>
-          <h2 className="v3-h2">How Vihakids works, at a glance</h2>
+          <h2 className="v3-h2">How Viha Kids works, at a glance</h2>
         </div>
         <dl className="v3-facts">
           {FACTS.map((f) => (

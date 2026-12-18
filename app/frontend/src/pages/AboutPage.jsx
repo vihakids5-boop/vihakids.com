@@ -5,22 +5,22 @@ const WHATSAPP_URL =
 
 export default function AboutPage() {
   useDocumentHead({
-    title: 'About Vihakids | Online Tuition, Classes 1–10',
-    description: 'Vihakids teaches live online classes in English, Hindi, Math, Science and Kannada for Classes 1 to 10, CBSE, ICSE and State Board. Our story and approach.',
+    title: 'About Viha Kids | Online Tuition, Classes 1–10',
+    description: 'Viha Kids teaches live online classes in English, Hindi, Math, Science and Kannada for Classes 1 to 10, CBSE, ICSE and State Board. Our story and approach.',
   });
 
   return (
     <main id="top">
       <div className="wrap">
         <div className="page-head">
-          <span className="eyebrow">About Vihakids</span>
+          <span className="eyebrow">About Viha Kids</span>
           <h1>Confident kids in English, Hindi, Math, Science and Kannada</h1>
-          <p className="lead">Vihakids (also written Viha Kids) started with a simple observation: some school subjects need more one-on-one attention than a crowded classroom can give.</p>
+          <p className="lead">Viha Kids (also written Vihakids) started with a simple observation: some school subjects need more one-on-one attention than a crowded classroom can give.</p>
         </div>
 
         <div className="page-body prose">
           <h2>Why We Exist</h2>
-          <p>Many families across India speak a regional language at home, while their children are expected to read, write and score well in English or a second language at school — and Math concepts can move faster in class than a child is ready for. That gap is where Vihakids comes in — patient, one-on-one online support in subjects that can otherwise feel intimidating, wherever in India a family is based.</p>
+          <p>Many families across India speak a regional language at home, while their children are expected to read, write and score well in English or a second language at school — and Math concepts can move faster in class than a child is ready for. That gap is where Viha Kids comes in — patient, one-on-one online support in subjects that can otherwise feel intimidating, wherever in India a family is based.</p>
           <p>We offer structured, grade-wise online classes in English, Hindi, Mathematics, Science and Kannada for students from 1st to 10th Standard, across <strong>CBSE</strong>, <strong>ICSE</strong> and State Board syllabus.</p>
 
           <h2>Our Mission</h2>

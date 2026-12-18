@@ -5,7 +5,7 @@ import { STATIC_ROUTE_HEADS } from '../data/staticRouteHeads';
 import { FAQ_GROUPS, ALL_FAQS, buildFaqJsonLd } from '../data/faqs';
 
 const WHATSAPP_URL =
-  'https://wa.me/919972577828?text=Hi%2C%20I%20have%20a%20question%20about%20Vihakids%20online%20tuitions';
+  'https://wa.me/919972577828?text=Hi%2C%20I%20have%20a%20question%20about%20Viha%20Kids%20online%20tuitions';
 
 const JSONLD_ID = 'faq-page-jsonld';
 
@@ -68,7 +68,7 @@ export default function FaqPage() {
 
           <aside className="faq-still-asking">
             <h2>Still have a question?</h2>
-            <p>Message us on WhatsApp and a real person from Vihakids replies the same day — no bot, no sales script.</p>
+            <p>Message us on WhatsApp and a real person from Viha Kids replies the same day — no bot, no sales script.</p>
             <div className="faq-still-asking-ctas">
               <a className="btn btn-primary" href={WHATSAPP_URL} target="_blank" rel="noopener">Ask on WhatsApp</a>
               <Link className="btn btn-ghost" to="/register">Book a free demo</Link>

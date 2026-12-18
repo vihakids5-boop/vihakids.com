@@ -6,7 +6,7 @@ export default function BlogExamStressConfidencePage() {
       slug="/blog-exam-stress-confidence.html"
       category="Confidence & Wellbeing"
       title="How to Help Your Child Build Real Confidence, Not Just Chase Marks"
-      metaTitle="Building Real Confidence in Your Child | Vihakids"
+      metaTitle="Building Real Confidence in Your Child | Viha Kids"
       description="Practical, everyday ways parents can help a child build genuine academic confidence, so exam stress goes down and grades follow naturally."
       meta="12 Sep 2026 · 6 min read"
       ctaHeading="Want a tutor who builds confidence, not just covers the syllabus?"

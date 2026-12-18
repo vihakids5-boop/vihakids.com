@@ -6,7 +6,7 @@ export default function BlogScienceLearningTipsPage() {
       slug="/blog-science-learning-tips.html"
       category="Science"
       title="How to Help Your Child Understand Science — Not Just Memorise It"
-      metaTitle="Helping Your Child Understand Science | Vihakids"
+      metaTitle="Helping Your Child Understand Science | Viha Kids"
       description="Five practical, no-extra-class ways to help your child build real Science understanding at home instead of memorising definitions and diagrams."
       meta="20 Aug 2026 · 5 min read"
       ctaHeading="Tell us the Science topic your child is stuck on"
@@ -44,7 +44,7 @@ export default function BlogScienceLearningTipsPage() {
       </ul>
 
       <h2>When to consider extra support</h2>
-      <p>If your child consistently does well on Science homework but struggles the moment a question is phrased differently from the textbook, that's a strong sign they're memorising rather than understanding — and it usually responds well to focused, one-on-one explanation rather than more worksheets. That's the kind of gap we specifically work on with Science students at Vihakids, alongside Kannada, Hindi and Math.</p>
+      <p>If your child consistently does well on Science homework but struggles the moment a question is phrased differently from the textbook, that's a strong sign they're memorising rather than understanding — and it usually responds well to focused, one-on-one explanation rather than more worksheets. That's the kind of gap we specifically work on with Science students at Viha Kids, alongside Kannada, Hindi and Math.</p>
     </BlogPostLayout>
   );
 }

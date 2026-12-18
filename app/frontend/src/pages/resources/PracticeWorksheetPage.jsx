@@ -327,7 +327,7 @@ export default function PracticeWorksheetPage({ slug }) {
         ))}
 
         <p className="pw-print-brand">
-          Free worksheet from Vihakids · www.vihakids.com · Live 1-on-1 online tuition, Classes 1–10 · Free demo class: +91 99725 77828
+          Free worksheet from Viha Kids · www.vihakids.com · Live 1-on-1 online tuition, Classes 1–10 · Free demo class: +91 99725 77828
         </p>
 
         {showAnswers && (

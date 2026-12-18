@@ -3,7 +3,7 @@ import { api } from '../lib/api';
 import { trackEvent } from '../lib/gtag';
 
 const WELCOME_MESSAGE =
-  "Hi! I'm Viha, the Vihakids assistant. Ask me about our English, Hindi, Math, Science or Kannada classes, grades, boards, or the free demo class.";
+  "Hi! I'm Viha, the Viha Kids assistant. Ask me about our English, Hindi, Math, Science or Kannada classes, grades, boards, or the free demo class.";
 
 function ChatIcon() {
   return (
@@ -85,10 +85,10 @@ export default function ChatWidget() {
   return (
     <div className="chat-widget">
       {open && (
-        <div className="chat-panel" role="dialog" aria-label="Vihakids chat assistant">
+        <div className="chat-panel" role="dialog" aria-label="Viha Kids chat assistant">
           <div className="chat-panel-header">
             <div>
-              <strong>Ask Vihakids</strong>
+              <strong>Ask Viha Kids</strong>
               <span>Usually replies in seconds</span>
             </div>
             <button type="button" className="chat-close" onClick={() => setOpen(false)} aria-label="Close chat">
@@ -126,7 +126,7 @@ export default function ChatWidget() {
         type="button"
         className={`chat-fab${open ? ' chat-fab-open' : ''}`}
         onClick={() => (open ? setOpen(false) : handleOpen())}
-        aria-label={open ? 'Close chat' : 'Chat with Vihakids'}
+        aria-label={open ? 'Close chat' : 'Chat with Viha Kids'}
       >
         {open ? <CloseIcon /> : <ChatIcon />}
         {!open && <span className="chat-fab-badge" aria-hidden="true">🎓</span>}

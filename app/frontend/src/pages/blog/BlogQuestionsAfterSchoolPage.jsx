@@ -6,7 +6,7 @@ export default function BlogQuestionsAfterSchoolPage() {
       slug="/blog-questions-after-school.html"
       category="Parent Guide"
       title="Stop Asking “How Was School?” 7 Questions That Get Children Talking"
-      metaTitle="7 Better Questions Than “How Was School?” | Vihakids"
+      metaTitle="7 Better Questions Than “How Was School?” | Viha Kids"
       description="Seven after-school questions that get more than “fine” from children in Classes 1–10, why each one works, and what the answers tell you."
       meta="11 Nov 2026 · 5 min read"
       ctaHeading="Heard an answer that worries you?"

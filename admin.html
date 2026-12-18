@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Registrations Admin | Vihakids</title>
+<title>Registrations Admin | Viha Kids</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1F6FA0">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -105,7 +105,7 @@
 
 <header>
   <div class="bar">
-    <a href="index.html" class="brand"><span class="brand-word"><span class="v-accent">V</span>ihakids</span><small>Registrations admin</small></a>
+    <a href="index.html" class="brand"><span class="brand-word"><span class="v-accent">V</span>iha Kids</span><small>Registrations admin</small></a>
     <div class="who hidden" id="who">
       <span id="whoEmail"></span>
       <button class="btn btn-ghost btn-sm" id="signOut" type="button">Sign out</button>
@@ -117,7 +117,7 @@
   <!-- LOGIN -->
   <section class="card login" id="loginView">
     <h1>Sign in</h1>
-    <p>Admin access for Vihakids staff only.</p>
+    <p>Admin access for Viha Kids staff only.</p>
     <form id="loginForm">
       <div class="field">
         <label for="email">Email</label>
@@ -361,7 +361,7 @@
     $('rows').innerHTML = rows.map(r => {
       const status = r.status || 'new';
       const digits = String(r.phone||'').replace(/\D/g,'');
-      const wa = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(`Hi ${r.parentName||''}, this is Vihakids. Thank you for registering for ${(r.subjects||[]).join(', ')} tuition. When is a good time for a free demo class?`);
+      const wa = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(`Hi ${r.parentName||''}, this is Viha Kids. Thank you for registering for ${(r.subjects||[]).join(', ')} tuition. When is a good time for a free demo class?`);
       return `<tr data-id="${esc(r.id)}">
         <td class="when">${esc(fmt(toDate(r.createdAt)))}</td>
         <td class="name">${esc(r.parentName)}</td>
@@ -403,7 +403,7 @@
     $('tRows').innerHTML = rows.map(r => {
       const status = r.status || 'new';
       const digits = String(r.phone||'').replace(/\D/g,'');
-      const wa = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(`Hi ${r.fullName||''}, this is Vihakids. Thank you for applying to teach ${(r.subjects||[]).join(', ')}. When is a good time for a quick call?`);
+      const wa = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(`Hi ${r.fullName||''}, this is Viha Kids. Thank you for applying to teach ${(r.subjects||[]).join(', ')}. When is a good time for a quick call?`);
       return `<tr data-id="${esc(r.id)}">
         <td class="when">${esc(fmt(toDate(r.createdAt)))}</td>
         <td class="name">${esc(r.fullName)}</td>

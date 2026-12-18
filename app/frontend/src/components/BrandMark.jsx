@@ -1,4 +1,4 @@
-// The Vihakids mark: a cream V on a brand-green tile.
+// The Viha Kids mark: a cream V on a brand-green tile.
 //
 // Inlined rather than loaded from /vihakids-mark.svg so it paints with the
 // first render (no extra request, nothing to flash in) and so the prerendered
@@ -15,7 +15,7 @@ export default function BrandMark({ size = 34, className = '' }) {
       width={size}
       height={size}
       role="img"
-      aria-label="Vihakids"
+      aria-label="Viha Kids"
       focusable="false"
     >
       <rect width="128" height="128" rx="30" fill="var(--marigold)" />

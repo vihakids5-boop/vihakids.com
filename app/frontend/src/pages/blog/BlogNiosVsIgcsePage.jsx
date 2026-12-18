@@ -92,7 +92,7 @@ export default function BlogNiosVsIgcsePage() {
       </ul>
 
       <h2>Where a tutor fits in</h2>
-      <p>Neither NIOS nor a private IGCSE entry gives a child a daily teacher. Most homeschooling parents handle the subjects they are comfortable with and bring in help for one or two — very often Math. At Vihakids a tutor teaches one child at a time from the family’s own books, whichever route you pick; see our page on <Link to="/homeschool-math-tutor-india">one-on-one Math tuition for homeschoolers</Link>. We teach the subject; admission, registration and exam entry stay between your family and NIOS or the Cambridge school.</p>
+      <p>Neither NIOS nor a private IGCSE entry gives a child a daily teacher. Most homeschooling parents handle the subjects they are comfortable with and bring in help for one or two — very often Math. At Viha Kids a tutor teaches one child at a time from the family’s own books, whichever route you pick; see our page on <Link to="/homeschool-math-tutor-india">one-on-one Math tuition for homeschoolers</Link>. We teach the subject; admission, registration and exam entry stay between your family and NIOS or the Cambridge school.</p>
 
       <p><em>Rules, dates and eligibility for both NIOS and Cambridge exams change from year to year. This guide was checked in December 2026; please confirm the current position on nios.ac.in and cambridgeinternational.org, and with the school or college your child plans to join.</em></p>
     </BlogPostLayout>

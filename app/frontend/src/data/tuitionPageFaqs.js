@@ -1,7 +1,7 @@
 // Page-specific FAQs for the highest-value tuition landing pages.
 // Each landing page otherwise shares one template, so these give every page
 // its own substantial, parent-focused content (and FAQPage structured data,
-// rendered by TuitionLandingPage.jsx). Answers must stay true to how Vihakids
+// rendered by TuitionLandingPage.jsx). Answers must stay true to how Viha Kids
 // actually teaches — keep them in line with src/data/faqs.js.
 
 export const TUITION_PAGE_FAQS = {
@@ -12,7 +12,7 @@ export const TUITION_PAGE_FAQS = {
     },
     {
       q: 'Which CBSE subjects can my child take?',
-      a: 'English, Hindi, Mathematics, Science and Kannada, for Classes 1 to 10. Many families take two subjects with Vihakids — for example Math and Science, or Hindi and Kannada.',
+      a: 'English, Hindi, Mathematics, Science and Kannada, for Classes 1 to 10. Many families take two subjects with Viha Kids — for example Math and Science, or Hindi and Kannada.',
     },
     {
       q: 'How do you prepare for CBSE periodic tests and the Class 10 board exam?',
@@ -97,15 +97,15 @@ export const TUITION_PAGE_FAQS = {
   // makes sense when a search engine or AI assistant quotes it on its own.
   'math-online-tuition': [
     {
-      q: 'How does Vihakids teach online Math for Classes 1 to 10?',
-      a: 'Vihakids teaches live, one-on-one online Math classes from the same textbook and syllabus your child follows at school. The tutor works through the school’s chapters, practice problems and exam-style questions step by step, at your child’s pace, instead of following a separate curriculum of our own.',
+      q: 'How does Viha Kids teach online Math for Classes 1 to 10?',
+      a: 'Viha Kids teaches live, one-on-one online Math classes from the same textbook and syllabus your child follows at school. The tutor works through the school’s chapters, practice problems and exam-style questions step by step, at your child’s pace, instead of following a separate curriculum of our own.',
     },
     {
-      q: 'Is Vihakids Math tuition 1-on-1 or in a group batch?',
-      a: 'The standard Vihakids Math class is live and 1-on-1: one tutor with one child. A shy or struggling child can ask “why?” as many times as needed, and the tutor sees every step of the working and slows down straight away when a basic such as fractions or word problems needs more time.',
+      q: 'Is Viha Kids Math tuition 1-on-1 or in a group batch?',
+      a: 'The standard Viha Kids Math class is live and 1-on-1: one tutor with one child. A shy or struggling child can ask “why?” as many times as needed, and the tutor sees every step of the working and slows down straight away when a basic such as fractions or word problems needs more time.',
     },
     {
-      q: 'Which boards and countries does Vihakids teach Math for?',
+      q: 'Which boards and countries does Viha Kids teach Math for?',
       a: 'CBSE, ICSE and State Board for Classes 1 to 10, as well as Cambridge (including IGCSE) and IB students. Classes are open to families anywhere in India and to Indian families in the USA, UAE, UK and Singapore, with class times arranged around your time zone.',
     },
     {
@@ -131,8 +131,8 @@ export const TUITION_PAGE_FAQS = {
   ],
   'online-tuition-bengaluru': [
     {
-      q: 'Is Vihakids based in Bengaluru?',
-      a: 'Yes. Vihakids is a Bengaluru-based online tuition service. Classes are live online, so your child learns from home — no travel across the city in traffic.',
+      q: 'Is Viha Kids based in Bengaluru?',
+      a: 'Yes. Viha Kids is a Bengaluru-based online tuition service. Classes are live online, so your child learns from home — no travel across the city in traffic.',
     },
     {
       q: 'Which boards do Bengaluru children you teach follow?',
@@ -154,7 +154,7 @@ export const TUITION_PAGE_FAQS = {
   'homeschool-math-tutor-india': [
     {
       q: 'Do you teach homeschooled children, or only school students?',
-      a: 'Both. Vihakids teaches live 1-on-1 online Math classes for homeschooled children in India at Class 1 to Class 10 level. The tutor follows the books and plan your family uses rather than a school timetable.',
+      a: 'Both. Viha Kids teaches live 1-on-1 online Math classes for homeschooled children in India at Class 1 to Class 10 level. The tutor follows the books and plan your family uses rather than a school timetable.',
     },
     {
       q: 'Which Math curriculum do you follow for homeschoolers?',
@@ -170,7 +170,7 @@ export const TUITION_PAGE_FAQS = {
     },
     {
       q: 'Will the tutor help us prepare for NIOS or IGCSE Math exams?',
-      a: 'Yes, by teaching the content and practising exam-style questions from your child’s own material. Exam registration, dates and fees are handled by NIOS or by the Cambridge school where your child is entered, not by Vihakids.',
+      a: 'Yes, by teaching the content and practising exam-style questions from your child’s own material. Exam registration, dates and fees are handled by NIOS or by the Cambridge school where your child is entered, not by Viha Kids.',
     },
     {
       q: 'Can I try a class before deciding?',
@@ -180,7 +180,7 @@ export const TUITION_PAGE_FAQS = {
   'nios-class-10-math-online-classes': [
     {
       q: 'Do you teach NIOS Class 10 Mathematics?',
-      a: 'Yes, as one-on-one online classes taught from the learner’s own NIOS Mathematics study material. NIOS is a new syllabus for Vihakids; our tutors already teach Class 9 and 10 Math for CBSE, ICSE and State Board, which covers largely the same topics.',
+      a: 'Yes, as one-on-one online classes taught from the learner’s own NIOS Mathematics study material. NIOS is a new syllabus for Viha Kids; our tutors already teach Class 9 and 10 Math for CBSE, ICSE and State Board, which covers largely the same topics.',
     },
     {
       q: 'What does “foundation classes” mean here?',
@@ -206,7 +206,7 @@ export const TUITION_PAGE_FAQS = {
   'morning-online-tuition-homeschool': [
     {
       q: 'What morning timings are available?',
-      a: 'Early-morning slots are available with most Vihakids tutors. Later weekday morning and daytime slots depend on the tutor, so we confirm the exact time on WhatsApp after the free demo instead of promising a fixed hour here.',
+      a: 'Early-morning slots are available with most Viha Kids tutors. Later weekday morning and daytime slots depend on the tutor, so we confirm the exact time on WhatsApp after the free demo instead of promising a fixed hour here.',
     },
     {
       q: 'Which subjects can a homeschooled child take?',

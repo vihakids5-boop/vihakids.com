@@ -10,7 +10,7 @@ export default function BlogCbseVsIcsePage() {
       slug="/blog-cbse-vs-icse-which-is-better.html"
       category="Boards"
       title="CBSE vs ICSE: Which Is Better for My Child?"
-      metaTitle="CBSE vs ICSE: Which Is Better for My Child? | Vihakids"
+      metaTitle="CBSE vs ICSE: Which Is Better for My Child? | Viha Kids"
       description="CBSE or ICSE? A plain comparison of syllabus, English, Math and Science, exams, entrance tests and changing schools, with tables and a way to decide."
       meta="18 Dec 2026 · 8 min read"
       ctaHeading="Whichever board you choose, the basics decide the marks"
@@ -92,7 +92,7 @@ export default function BlogCbseVsIcsePage() {
       </ul>
 
       <h2>What matters more than the board</h2>
-      <p>In both boards, most marks are lost on basics from earlier classes — fractions and equations in Math, tenses and comprehension in English — rather than on the current chapter. A child with firm basics does well under either board. At Vihakids a tutor teaches one child at a time from the child’s own school textbook, whether that is <Link to="/cbse-online-tuition">CBSE</Link> or <Link to="/icse-online-tuition">ICSE</Link>. If you are still comparing boards including State Board, our guide to <Link to="/blog-cbse-icse-state-board-kannada-hindi.html">what CBSE, ICSE and State Board mean</Link> covers the third option.</p>
+      <p>In both boards, most marks are lost on basics from earlier classes — fractions and equations in Math, tenses and comprehension in English — rather than on the current chapter. A child with firm basics does well under either board. At Viha Kids a tutor teaches one child at a time from the child’s own school textbook, whether that is <Link to="/cbse-online-tuition">CBSE</Link> or <Link to="/icse-online-tuition">ICSE</Link>. If you are still comparing boards including State Board, our guide to <Link to="/blog-cbse-icse-state-board-kannada-hindi.html">what CBSE, ICSE and State Board mean</Link> covers the third option.</p>
 
       <p><em>Exam rules change. The CBSE two-exam pattern described here applies from the 2026 Class 10 exams; please confirm current details on cbse.gov.in and cisce.org, and with your child’s school. This guide was checked in December 2026.</em></p>
     </BlogPostLayout>

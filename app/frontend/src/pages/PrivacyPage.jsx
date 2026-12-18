@@ -4,8 +4,8 @@ import { useDocumentHead } from '../lib/useDocumentHead';
 
 export default function PrivacyPage() {
   useDocumentHead({
-    title: 'Privacy Policy | Vihakids Online Tuitions',
-    description: 'Privacy Policy for Vihakids online English, Hindi, Math, Science and Kannada tuitions, serving students across India.',
+    title: 'Privacy Policy | Viha Kids Online Tuitions',
+    description: 'Privacy Policy for Viha Kids online English, Hindi, Math, Science and Kannada tuitions, serving students across India.',
   });
 
   return (
@@ -14,7 +14,7 @@ export default function PrivacyPage() {
         <h1>Privacy Policy</h1>
         <p className="updated">Last updated: 21 September 2026</p>
 
-        <p>This Privacy Policy explains how Vihakids ("Vihakids", "we", "us", "our") collects, uses and protects information when you interact with our website or enroll in our online English, Hindi, Math, Science or Kannada tuition classes.</p>
+        <p>This Privacy Policy explains how Viha Kids ("Viha Kids", "we", "us", "our") collects, uses and protects information when you interact with our website or enroll in our online English, Hindi, Math, Science or Kannada tuition classes.</p>
 
         <h2>1. Information We Collect</h2>
         <p>Our website has no user accounts. We collect information when you fill in one of our website forms, use our chat assistant, or contact us over WhatsApp or phone.</p>
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
           <li>Review teacher applications and contact applicants</li>
         </ul>
         <p>We do not sell or rent your information to third parties, and we do not use it for unrelated marketing.</p>
-        <p>Form submissions are stored in Google Firebase (Cloud Firestore), a database service run by Google. Only the Vihakids team can see them, through a sign-in-protected admin page. The companies that help us run the website handle data only on our behalf: Google for data storage, Anthropic for the chat assistant, and Amazon Web Services for website hosting. Some of them may process data outside India.</p>
+        <p>Form submissions are stored in Google Firebase (Cloud Firestore), a database service run by Google. Only the Viha Kids team can see them, through a sign-in-protected admin page. The companies that help us run the website handle data only on our behalf: Google for data storage, Anthropic for the chat assistant, and Amazon Web Services for website hosting. Some of them may process data outside India.</p>
 
         <h2>3. Communication Channels</h2>
         <p>We communicate primarily via WhatsApp and phone calls. These platforms are operated by third parties (such as Meta, for WhatsApp) and are governed by their own privacy policies. Messages sent through them are subject to those platforms' terms.</p>

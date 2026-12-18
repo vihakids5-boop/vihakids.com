@@ -111,7 +111,7 @@ export default function TuitionLandingPage({ data }) {
             </>
           )}
 
-          <h2>Why parents choose Vihakids for this</h2>
+          <h2>Why parents choose Viha Kids for this</h2>
           <ul>
             {highlights.map((h) => <li key={h.slice(0, 24)}>{h}</li>)}
           </ul>

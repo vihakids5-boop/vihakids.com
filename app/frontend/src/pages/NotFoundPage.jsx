@@ -9,8 +9,8 @@ import { useDocumentHead } from '../lib/useDocumentHead';
 // is what CloudFront returns, with a real 404 status, for missing files.
 export default function NotFoundPage() {
   useDocumentHead({
-    title: 'Page not found | Vihakids',
-    description: 'This page does not exist. Find online tuition for Classes 1–10, free worksheets and parent guides on Vihakids.',
+    title: 'Page not found | Viha Kids',
+    description: 'This page does not exist. Find online tuition for Classes 1–10, free worksheets and parent guides on Viha Kids.',
   });
 
   useEffect(() => {
@@ -31,7 +31,7 @@ export default function NotFoundPage() {
         </div>
         <div className="page-body prose">
           <ul>
-            <li><Link to="/">Vihakids home — online tuition for Classes 1–10</Link></li>
+            <li><Link to="/">Viha Kids home — online tuition for Classes 1–10</Link></li>
             <li><Link to="/register">Book a free demo class</Link></li>
             <li><Link to="/cbse-online-tuition">CBSE online tuition</Link></li>
             <li><Link to="/icse-online-tuition">ICSE online tuition</Link></li>

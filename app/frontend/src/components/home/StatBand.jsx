@@ -7,7 +7,7 @@ const STATS = [
 
 export default function StatBand() {
   return (
-    <section className="v2-stats" aria-label="Vihakids at a glance">
+    <section className="v2-stats" aria-label="Viha Kids at a glance">
       <div className="wrap v2-stats-grid">
         {STATS.map((s) => (
           <div className="v2-stat" key={s.label}>

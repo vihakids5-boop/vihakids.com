@@ -48,7 +48,7 @@ export default function Footer() {
         <Link to="/" className="brand">
           <BrandMark size={32} />
           <span className="brand-text">
-            <span className="brand-word"><span className="v-accent">V</span>ihakids</span>
+            <span className="brand-word"><span className="v-accent">V</span>iha Kids</span>
             <span className="brand-tagline">Online Tuitions · Bengaluru, India</span>
           </span>
         </Link>
@@ -65,10 +65,10 @@ export default function Footer() {
         <Link to="/blog.html" style={linkStyle}>Blog</Link>
         <Link to="/worksheets" style={linkStyle}>Free Worksheets</Link>
         <div className="footer-socials" style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-          <a href="https://www.facebook.com/profile.php?id=61592292419267" target="_blank" rel="noopener noreferrer" aria-label="Vihakids on Facebook (opens in a new tab)" style={iconLinkStyle}><FacebookIcon /></a>
-          <a href="https://www.instagram.com/vihakids5/" target="_blank" rel="noopener noreferrer" aria-label="Vihakids on Instagram (opens in a new tab)" style={iconLinkStyle}><InstagramIcon /></a>
-          <a href="https://www.youtube.com/@vihakids5" target="_blank" rel="noopener noreferrer" aria-label="Vihakids on YouTube (opens in a new tab)" style={iconLinkStyle}><YouTubeIcon /></a>
-          <a href="https://x.com/vihakids" target="_blank" rel="noopener noreferrer" aria-label="Vihakids on X (opens in a new tab)" style={iconLinkStyle}><XIcon /></a>
+          <a href="https://www.facebook.com/profile.php?id=61592292419267" target="_blank" rel="noopener noreferrer" aria-label="Viha Kids on Facebook (opens in a new tab)" style={iconLinkStyle}><FacebookIcon /></a>
+          <a href="https://www.instagram.com/vihakids5/" target="_blank" rel="noopener noreferrer" aria-label="Viha Kids on Instagram (opens in a new tab)" style={iconLinkStyle}><InstagramIcon /></a>
+          <a href="https://www.youtube.com/@vihakids5" target="_blank" rel="noopener noreferrer" aria-label="Viha Kids on YouTube (opens in a new tab)" style={iconLinkStyle}><YouTubeIcon /></a>
+          <a href="https://x.com/vihakids" target="_blank" rel="noopener noreferrer" aria-label="Viha Kids on X (opens in a new tab)" style={iconLinkStyle}><XIcon /></a>
         </div>
         <Link to="/terms.html" style={linkStyle}>Terms &amp; Conditions</Link>
         <Link to="/privacy.html" style={linkStyle}>Privacy Policy</Link>
@@ -78,7 +78,7 @@ export default function Footer() {
         {/* A button, not a link: /admin is noindex and disallowed in robots.txt, so
             a sitewide <a rel="nofollow"> to it only wasted internal link equity. */}
         <button type="button" onClick={() => navigate('/admin')} style={linkButtonStyle}>Admin login</button>
-        <p>© 2026 Vihakids (Viha Kids), Bengaluru · Online English, Hindi, Math, Science &amp; Kannada tuitions across India</p>
+        <p>© 2026 Viha Kids (Vihakids), Bengaluru · Online English, Hindi, Math, Science &amp; Kannada tuitions across India</p>
       </div>
     </footer>
   );

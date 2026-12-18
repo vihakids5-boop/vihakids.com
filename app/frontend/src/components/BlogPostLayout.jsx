@@ -20,7 +20,7 @@ const ALL_POSTS = [
 // `metaTitle` is the short <title> for search results; `title` stays the full
 // editorial headline shown as the H1.
 export default function BlogPostLayout({ slug, category, title, metaTitle, description, meta, ctaHeading, ctaBody, ctaWhatsAppText, relatedLinks, children }) {
-  useDocumentHead({ title: metaTitle || `${title} | Vihakids`, description });
+  useDocumentHead({ title: metaTitle || `${title} | Viha Kids`, description });
   const morePosts = ALL_POSTS.filter((p) => p.slug !== slug);
 
   return (

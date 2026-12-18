@@ -49,7 +49,7 @@ export default function ChooseSection() {
               <span className="v2-check-n" aria-hidden="true">{i + 1}</span>
               <h3>{c.question}</h3>
               <p className="v2-check-theirs"><span aria-hidden="true">⚠️</span> {c.theirs}</p>
-              <p className="v2-check-ours"><span aria-hidden="true">✅</span> <strong>At Vihakids:</strong> {c.ours}</p>
+              <p className="v2-check-ours"><span aria-hidden="true">✅</span> <strong>At Viha Kids:</strong> {c.ours}</p>
             </li>
           ))}
         </ol>

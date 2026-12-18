@@ -14,7 +14,7 @@ export default function RealitySection() {
           </div>
           <div className="vs">vs</div>
           <div className="contrast-card" style={{ '--card-accent': 'var(--oxide)' }}>
-            <h3>In a Vihakids class</h3>
+            <h3>In a Viha Kids class</h3>
             <p>One tutor, one child. Every doubt is cleared the moment it appears, in English, Hindi, Math, Science or Kannada, at your child's own pace.</p>
           </div>
         </div>

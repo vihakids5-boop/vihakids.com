@@ -124,7 +124,7 @@ function blogPostingJsonLd(route, headline, description) {
     description,
     datePublished: `${dates.published}T09:00:00+05:30`,
     dateModified: `${dates.modified || dates.published}T09:00:00+05:30`,
-    author: { '@type': 'Organization', name: 'Vihakids', url: `${SITE_ORIGIN}/`, ...org },
+    author: { '@type': 'Organization', name: 'Viha Kids', url: `${SITE_ORIGIN}/`, ...org },
     publisher: org,
     mainEntityOfPage: { '@type': 'WebPage', '@id': SITE_ORIGIN + route },
     ...(OG_IMAGE ? { image: OG_IMAGE } : {}),
@@ -209,7 +209,7 @@ for (const entry of routes) {
   const { html: body } = await render('/__vihakids-not-found__');
   if (!/<h1[\s>]/.test(body)) throw new Error('prerender: 404 page rendered without an <h1>');
   let html = template;
-  html = replaceOnce(html, /<title>[^<]*<\/title>/, '<title>Page not found | Vihakids</title>', '<title>', route);
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, '<title>Page not found | Viha Kids</title>', '<title>', route);
   html = replaceOnce(html, /(<meta name="robots" content=")[^"]*(")/, '$1noindex, follow$2', 'robots', route);
   html = replaceOnce(html, /\s*<link rel="canonical" href="[^"]*"\s*\/?>/, '', 'canonical', route);
   html = replaceOnce(html, FAQ_JSONLD, '', 'homepage FAQPage JSON-LD', route);
@@ -224,7 +224,7 @@ for (const entry of routes) {
 {
   const route = '/admin';
   let html = template;
-  html = replaceOnce(html, /<title>[^<]*<\/title>/, '<title>Admin | Vihakids</title>', '<title>', route);
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, '<title>Admin | Viha Kids</title>', '<title>', route);
   html = replaceOnce(html, /(<meta name="robots" content=")[^"]*(")/, '$1noindex, nofollow$2', 'robots', route);
   html = replaceOnce(html, /(<link rel="canonical" href=")[^"]*(")/, `$1${SITE_ORIGIN}${route}$2`, 'canonical', route);
   html = replaceOnce(html, FAQ_JSONLD, '', 'homepage FAQPage JSON-LD', route);

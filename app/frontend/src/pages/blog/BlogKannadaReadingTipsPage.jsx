@@ -7,7 +7,7 @@ export default function BlogKannadaReadingTipsPage() {
       slug="/blog-kannada-reading-tips.html"
       category="Kannada"
       title="5 Simple Ways to Help Your Child Read Kannada Confidently at Home"
-      metaTitle="5 Ways to Help Your Child Read Kannada at Home | Vihakids"
+      metaTitle="5 Ways to Help Your Child Read Kannada at Home | Viha Kids"
       description="Practical, no-extra-class tips to help your child build real Kannada reading confidence at home — for parents of 1st to 10th Std students in Bengaluru."
       meta="19 Aug 2026 · 5 min read"
       ctaHeading="Want a second opinion on your child's reading level?"
@@ -50,7 +50,7 @@ export default function BlogKannadaReadingTipsPage() {
       <p>None of these take extra time from your day — they turn time you already spend together into Kannada time.</p>
 
       <h2>When to consider extra support</h2>
-      <p>If your child is in Class 3 or above and still reads Kannada noticeably slower than their grade level, or avoids reading aloud altogether, that's usually a sign they need focused, one-on-one practice rather than more worksheets. A patient tutor who can listen, correct gently, and build up passage length gradually often closes this gap faster than a parent juggling reading practice alongside everything else — which is exactly the kind of support we focus on at Vihakids.</p>
+      <p>If your child is in Class 3 or above and still reads Kannada noticeably slower than their grade level, or avoids reading aloud altogether, that's usually a sign they need focused, one-on-one practice rather than more worksheets. A patient tutor who can listen, correct gently, and build up passage length gradually often closes this gap faster than a parent juggling reading practice alongside everything else — which is exactly the kind of support we focus on at Viha Kids.</p>
     </BlogPostLayout>
   );
 }

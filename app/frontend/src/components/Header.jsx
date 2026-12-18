@@ -63,7 +63,7 @@ export default function Header() {
           <Link to="/" className="brand">
             <BrandMark size={38} />
             <span className="brand-text">
-              <span className="brand-word"><span className="v-accent">V</span>ihakids</span>
+              <span className="brand-word"><span className="v-accent">V</span>iha Kids</span>
               <span className="brand-tagline">Online Tuitions · Bengaluru, India</span>
             </span>
           </Link>
@@ -148,7 +148,7 @@ export default function Header() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener"
-            aria-label="Message Vihakids on WhatsApp (opens in a new tab)"
+            aria-label="Message Viha Kids on WhatsApp (opens in a new tab)"
           >
             WhatsApp
           </a>

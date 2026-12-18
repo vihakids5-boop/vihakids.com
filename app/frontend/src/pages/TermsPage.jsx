@@ -3,8 +3,8 @@ import { useDocumentHead } from '../lib/useDocumentHead';
 
 export default function TermsPage() {
   useDocumentHead({
-    title: 'Terms and Conditions | Vihakids',
-    description: 'Terms and Conditions for Vihakids online English, Hindi, Math, Science and Kannada tuitions, serving students across India.',
+    title: 'Terms and Conditions | Viha Kids',
+    description: 'Terms and Conditions for Viha Kids online English, Hindi, Math, Science and Kannada tuitions, serving students across India.',
   });
 
   return (
@@ -13,10 +13,10 @@ export default function TermsPage() {
         <h1>Terms and Conditions</h1>
         <p className="updated">Last updated: 10 August 2026</p>
 
-        <p>These Terms and Conditions ("Terms") govern the use of online tuition services in English, Hindi, Mathematics, Science and Kannada offered by Vihakids ("Vihakids", "we", "us", "our"), a Bengaluru-headquartered company serving students across India, to students and their parents or guardians ("you", "your"). By enrolling in or using our classes, you agree to these Terms.</p>
+        <p>These Terms and Conditions ("Terms") govern the use of online tuition services in English, Hindi, Mathematics, Science and Kannada offered by Viha Kids ("Viha Kids", "we", "us", "our"), a Bengaluru-headquartered company serving students across India, to students and their parents or guardians ("you", "your"). By enrolling in or using our classes, you agree to these Terms.</p>
 
-        <h2>1. About Vihakids</h2>
-        <p>Vihakids provides live, online tuitions in English, Hindi, Mathematics, Science and Kannada for students from 1st to 10th Standard, anywhere in India, covering <strong>CBSE</strong>, <strong>ICSE</strong> and State Board syllabus. Classes are conducted one-on-one or in small batches over video call.</p>
+        <h2>1. About Viha Kids</h2>
+        <p>Viha Kids provides live, online tuitions in English, Hindi, Mathematics, Science and Kannada for students from 1st to 10th Standard, anywhere in India, covering <strong>CBSE</strong>, <strong>ICSE</strong> and State Board syllabus. Classes are conducted one-on-one or in small batches over video call.</p>
 
         <h2>2. Enrollment</h2>
         <p>Enrollment is confirmed once a parent or guardian shares the student's grade, board and school details with us and a class schedule is agreed upon, typically over WhatsApp or phone call.</p>
@@ -41,10 +41,10 @@ export default function TermsPage() {
         <p>For students under 18, a parent or guardian is responsible for enrollment decisions, fee payments, and ensuring the student has the necessary device and internet access to attend online classes.</p>
 
         <h2>8. Intellectual Property</h2>
-        <p>Any teaching material, worksheets, or resources shared by Vihakids during classes are for the personal learning use of the enrolled student only and may not be redistributed or resold without our permission.</p>
+        <p>Any teaching material, worksheets, or resources shared by Viha Kids during classes are for the personal learning use of the enrolled student only and may not be redistributed or resold without our permission.</p>
 
         <h2>9. Limitation of Liability</h2>
-        <p>Vihakids strives to provide consistent, high-quality tuition but does not guarantee specific academic outcomes or exam results, as these also depend on the student's own effort and school environment.</p>
+        <p>Viha Kids strives to provide consistent, high-quality tuition but does not guarantee specific academic outcomes or exam results, as these also depend on the student's own effort and school environment.</p>
 
         <h2>10. Privacy</h2>
         <p>Information shared with us, such as contact details and school information, is used only to provide and coordinate tuition services and is not sold or shared with third parties for marketing purposes.</p>

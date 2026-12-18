@@ -6,7 +6,7 @@ export default function BlogCbseIcseStateBoardPage() {
       slug="/blog-cbse-icse-state-board-kannada-hindi.html"
       category="Boards & Syllabus"
       title="CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents"
-      metaTitle="CBSE, ICSE and State Board: Meaning in Kannada | Vihakids"
+      metaTitle="CBSE, ICSE and State Board: Meaning in Kannada | Viha Kids"
       description="What CBSE, ICSE and Karnataka State Board stand for, their meaning in Kannada, who runs each, and how each handles Kannada and Hindi — for parents."
       meta="19 Aug 2026 · Updated 21 Sep 2026 · 7 min read"
       ctaHeading="Not sure what your child specifically needs?"
@@ -91,7 +91,7 @@ export default function BlogCbseIcseStateBoardPage() {
       <p>For Hindi, the picture flips somewhat — CBSE and ICSE students usually get more structured classroom time, so support is often about strengthening grammar and composition for exams, while State Board Hindi can benefit from extra reading practice simply because it shares classroom hours with Kannada and English.</p>
 
       <h2>Why we ask about your board first</h2>
-      <p>At Vihakids, the first thing we ask a new family is their child's board and school — not to sort children into a rigid syllabus, but because it changes what "extra support" should actually focus on. A CBSE child struggling with Kannada usually needs different pacing than a State Board child, even if both are in Class 5.</p>
+      <p>At Viha Kids, the first thing we ask a new family is their child's board and school — not to sort children into a rigid syllabus, but because it changes what "extra support" should actually focus on. A CBSE child struggling with Kannada usually needs different pacing than a State Board child, even if both are in Class 5.</p>
     </BlogPostLayout>
   );
 }
