@@ -45,6 +45,7 @@ const HTML_ROUTES = [
   '/blog-questions-after-school.html',
   '/blog-learning-gap-signs.html',
   '/blog-nios-vs-igcse-homeschool-india.html',
+  '/blog-cbse-vs-icse-which-is-better.html',
   '/terms.html',
   '/privacy.html',
   '/cookies.html',
@@ -79,6 +80,7 @@ const BLOG_POST_DATES = {
   '/blog-learning-gap-signs.html': { published: '2026-11-10' },
   '/blog-questions-after-school.html': { published: '2026-11-11' },
   '/blog-nios-vs-igcse-homeschool-india.html': { published: '2026-12-02' },
+  '/blog-cbse-vs-icse-which-is-better.html': { published: '2026-12-18' },
 };
 const isBlogPost = (route) => /^\/blog-.+\.html$/.test(route);
 const WORKSHEET_ROUTES = new Set(PRACTICE_WORKSHEET_ROUTES.map((w) => `/${w.slug}`));

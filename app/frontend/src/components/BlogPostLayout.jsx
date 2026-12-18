@@ -14,6 +14,7 @@ const ALL_POSTS = [
   { slug: '/blog-questions-after-school.html', title: 'Stop Asking “How Was School?” 7 Questions That Get Children Talking' },
   { slug: '/blog-learning-gap-signs.html', title: '7 Signs Your Child Is Quietly Falling Behind — and What to Do' },
   { slug: '/blog-nios-vs-igcse-homeschool-india.html', title: 'NIOS vs IGCSE for Homeschooled Students in India: A Parent’s Guide' },
+  { slug: '/blog-cbse-vs-icse-which-is-better.html', title: 'CBSE vs ICSE: Which Is Better for My Child?' },
 ];
 
 // `metaTitle` is the short <title> for search results; `title` stays the full

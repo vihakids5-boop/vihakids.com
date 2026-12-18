@@ -16,8 +16,8 @@ const CATEGORY_LABEL = {
 };
 
 const RELATED_BLOG_POSTS = {
-  'cbse-online-tuition': [{ to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }],
-  'icse-online-tuition': [{ to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }],
+  'cbse-online-tuition': [{ to: '/blog-cbse-vs-icse-which-is-better.html', label: 'CBSE vs ICSE: Which Is Better for My Child?' }, { to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }],
+  'icse-online-tuition': [{ to: '/blog-cbse-vs-icse-which-is-better.html', label: 'CBSE vs ICSE: Which Is Better for My Child?' }, { to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }],
   'state-board-online-tuition': [{ to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }, { to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }],
   'math-online-tuition': [{ to: '/blog-choosing-online-math-tutor.html', label: 'How to Choose the Right Online Math Tutor for Your Child' }, { to: '/class-7-8-linear-equations-worksheet', label: 'Free Class 7–8 linear equations worksheet' }, { to: '/class-10-quadratic-equations-worksheet', label: 'Free Class 10 quadratic equations worksheet' }],
   'science-online-tuition': [{ to: '/blog-science-learning-tips.html', label: 'How to Help Your Child Understand Science — Not Just Memorise It' }, { to: '/class-9-motion-numericals-worksheet', label: 'Free Class 9 motion numericals worksheet' }, { to: '/class-10-balancing-chemical-equations-worksheet', label: 'Free Class 10 chemical equations worksheet' }],

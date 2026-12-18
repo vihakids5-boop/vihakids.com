@@ -5,6 +5,14 @@ const WHATSAPP_BASE = 'https://wa.me/919972577828?text=';
 
 const POSTS = [
   {
+    slug: '/blog-cbse-vs-icse-which-is-better.html',
+    cat: 'Boards',
+    title: 'CBSE vs ICSE: Which Is Better for My Child?',
+    excerpt: 'Syllabus, English, Math and Science, exams, entrance tests and changing schools compared side by side, with a simple way to decide.',
+    date: '18 Dec 2026',
+    read: '8 min read',
+  },
+  {
     slug: '/blog-nios-vs-igcse-homeschool-india.html',
     cat: 'Homeschooling',
     title: 'NIOS vs IGCSE for Homeschooled Students in India: A Parent’s Guide',
