@@ -15,11 +15,12 @@ export default function AboutPage() {
         <div className="page-head">
           <span className="eyebrow">About Viha Kids</span>
           <h1>Confident kids in English, Hindi, Math, Science and Kannada</h1>
-          <p className="lead">Viha Kids (also written Vihakids) started with a simple observation: some school subjects need more one-on-one attention than a crowded classroom can give.</p>
+          <p className="lead">Viha Kids is a Bengaluru-based online tuition service. It teaches English, Hindi, Maths, Science and Kannada to children in Classes 1 to 10 through live one-on-one classes, following CBSE, ICSE and State Board textbooks. Every family starts with a free 30-minute demo class.</p>
         </div>
 
         <div className="page-body prose">
           <h2>Why We Exist</h2>
+          <p>Viha Kids (also written Vihakids) started with a simple observation: some school subjects need more one-on-one attention than a crowded classroom can give.</p>
           <p>Many families across India speak a regional language at home, while their children are expected to read, write and score well in English or a second language at school — and Math concepts can move faster in class than a child is ready for. That gap is where Viha Kids comes in — patient, one-on-one online support in subjects that can otherwise feel intimidating, wherever in India a family is based.</p>
           <p>We offer structured, grade-wise online classes in English, Hindi, Mathematics, Science and Kannada for students from 1st to 10th Standard, across <strong>CBSE</strong>, <strong>ICSE</strong> and State Board syllabus.</p>
 
@@ -42,7 +43,7 @@ export default function AboutPage() {
             </div>
             <div className="content-why-item">
               <span className="mark">✓</span>
-              <p><strong>Personal attention</strong> — small batches, not a crowded classroom your child gets lost in.</p>
+              <p><strong>Personal attention</strong> — one tutor and one child in every class, not a crowded classroom your child gets lost in.</p>
             </div>
             <div className="content-why-item">
               <span className="mark">✓</span>

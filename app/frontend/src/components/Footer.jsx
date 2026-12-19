@@ -78,6 +78,7 @@ export default function Footer() {
         {/* A button, not a link: /admin is noindex and disallowed in robots.txt, so
             a sitewide <a rel="nofollow"> to it only wasted internal link equity. */}
         <button type="button" onClick={() => navigate('/admin')} style={linkButtonStyle}>Admin login</button>
+        <p>Viha Kids is a Bengaluru-based online tuition service. It teaches English, Hindi, Maths, Science and Kannada to children in Classes 1 to 10 through live one-on-one classes, following CBSE, ICSE and State Board textbooks. Every family starts with a free 30-minute demo class.</p>
         <p>© 2026 Viha Kids (Vihakids), Bengaluru · Online English, Hindi, Math, Science &amp; Kannada tuitions across India</p>
       </div>
     </footer>
