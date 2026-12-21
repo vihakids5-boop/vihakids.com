@@ -2,6 +2,19 @@
 
 > Viha Kids is a Bengaluru-based online tuition service. It teaches English, Hindi, Maths, Science and Kannada to children in Classes 1 to 10 through live one-on-one classes, following CBSE, ICSE and State Board textbooks. Every family starts with a free 30-minute demo class. Small batches of two to four children are arranged only when a family asks. Students join from across India and from abroad.
 
+## Key facts
+
+- Format: live one-on-one online classes over video call (one tutor, one child). Small batches of two to four children are arranged only when a family asks.
+- Classes: Class 1 to Class 10.
+- Subjects: English, Hindi, Maths, Science and Kannada.
+- Boards: CBSE, ICSE and State Board (including Karnataka State Board). Cambridge, IB and GCSE students from Indian families abroad are also supported.
+- Lessons follow the child's own school textbook.
+- Free demo: every family starts with a free 30-minute demo class.
+- Fees: one monthly fee per subject for 8 or more classes a month. No registration fee, no annual contract. The amount is shared on WhatsApp after the free demo.
+- Where: based on Begur-Koppa Road, Bengaluru, Karnataka, India. Classes are online, for families across India and abroad (USA, UAE, UK, Singapore and elsewhere).
+- Contact: phone and WhatsApp +91 99725 77828, Monday to Saturday, 9 AM to 9 PM India time.
+- Website: https://www.vihakids.com/
+
 ## Core pages
 
 - [Home](https://www.vihakids.com/): Overview, subjects, programs and free demo registration.
