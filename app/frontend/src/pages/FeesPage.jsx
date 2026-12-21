@@ -2,10 +2,9 @@ import { useDocumentHead } from '../lib/useDocumentHead';
 import { STATIC_ROUTE_HEADS } from '../data/staticRouteHeads';
 import RegisterFormWizard from '../components/RegisterFormWizard';
 
-// No amounts on this page, by the owner's decision (2026-10-05): the site says
-// how fees work — monthly, 8 or more classes, no other commitment — and the
-// actual figure is shared with the parent after the free demo. Do not add
-// prices, per-class costs or "from ₹…" lines back without being asked.
+// Fee ranges only, by the owner's decision (2026-12-21): ₹1,800 to ₹5,000 a month in
+// India, ₹4,000 to ₹10,000 a month for families abroad. No per-class costs, no
+// price table by class — the exact figure is still shared after the free demo.
 export default function FeesPage() {
   useDocumentHead(STATIC_ROUTE_HEADS['/fees']);
 
@@ -27,6 +26,13 @@ export default function FeesPage() {
             <li><span className="mark">✓</span><span><strong>Paid monthly.</strong> By UPI or bank transfer. No loans, no EMI plans, no finance agreements.</span></li>
           </ul>
 
+          <h2>The monthly fee range</h2>
+          <ul className="checklist">
+            <li><span className="mark">✓</span><span><strong>Families in India: ₹1,800 to ₹5,000 a month.</strong></span></li>
+            <li><span className="mark">✓</span><span><strong>Families abroad (NRI and other countries): ₹4,000 to ₹10,000 a month.</strong></span></li>
+          </ul>
+          <p>Where your child falls in the range depends on their class, the subjects they take and the number of classes a month. You get the exact figure after the free demo, before you decide anything.</p>
+
           <h2>How many classes a month</h2>
           <p>Every child starts with 8 classes a month. The tutor suggests more only after the free demo, and only if your child&rsquo;s gaps call for it.</p>
 
@@ -43,8 +49,8 @@ export default function FeesPage() {
             </div>
           </div>
 
-          <h2>How you find out the fee</h2>
-          <p>The free demo class always comes first. Afterwards we send you one WhatsApp message with what the tutor noticed and the monthly fee for your child&rsquo;s class and subject. If it is not for you, you simply say so — nobody will call to persuade you.</p>
+          <h2>How you find out the exact fee</h2>
+          <p>The free demo class always comes first. Afterwards we send you one WhatsApp message with what the tutor noticed and the exact monthly fee for your child&rsquo;s class and subject. If it is not for you, you simply say so — nobody will call to persuade you.</p>
 
           <h2>Ground rules</h2>
           <ul className="checklist">

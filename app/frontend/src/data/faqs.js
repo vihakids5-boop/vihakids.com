@@ -91,7 +91,7 @@ export const FAQ_GROUPS = [
     faqs: [
       {
         q: 'How much does it cost?',
-        a: 'One monthly fee per subject, for 8 or more classes a month, with no other commitment — no registration fee, no annual package. The fee depends on your child’s class, so we share it on WhatsApp after the free demo, once the tutor has met your child. You decide only then.',
+        a: 'One monthly fee per subject, for 8 or more classes a month, with no other commitment — no registration fee, no annual package. The monthly fee ranges from ₹1,800 to ₹5,000 for families in India and from ₹4,000 to ₹10,000 for families abroad, depending on your child’s class, the subjects and the number of classes. We share the exact figure on WhatsApp after the free demo, once the tutor has met your child. You decide only then.',
         link: { to: '/fees', label: 'How the fees work' },
       },
       {

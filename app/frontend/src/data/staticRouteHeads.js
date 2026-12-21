@@ -16,7 +16,7 @@ export const STATIC_ROUTE_HEADS = {
   },
   '/fees': {
     title: 'Fees | Simple Monthly Fee, No Commitment | Viha Kids',
-    description: 'How Viha Kids fees work: one monthly fee per subject for 8 or more 1-on-1 classes, no registration fee, no annual contract. You decide after a free demo.',
+    description: 'Viha Kids fees: ₹1,800 to ₹5,000 a month in India, ₹4,000 to ₹10,000 a month abroad, for 8 or more 1-on-1 classes. No registration fee. Free demo first.',
   },
   '/faq': {
     title: 'Parent FAQ | Online Tuition for Classes 1–10 — Viha Kids',

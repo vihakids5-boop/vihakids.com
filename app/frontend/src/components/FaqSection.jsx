@@ -27,7 +27,7 @@ const FAQS = [
   },
   {
     q: 'What does it cost after the demo?',
-    a: 'One monthly fee per subject, for 8 or more classes a month, with no registration fee and no annual contract. We share the fee on WhatsApp after the free demo, and you decide only then.',
+    a: 'One monthly fee per subject, for 8 or more classes a month, with no registration fee and no annual contract. It ranges from ₹1,800 to ₹5,000 a month in India and from ₹4,000 to ₹10,000 a month for families abroad. We share the exact fee on WhatsApp after the free demo, and you decide only then.',
     link: { to: '/fees', label: 'How the fees work' },
   },
   {
