@@ -68,7 +68,7 @@ const PAGE_PHONE_CODE = {
 };
 
 export default function TuitionLandingPage({ data }) {
-  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot } = data;
+  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare } = data;
 
   useDocumentHead({ title: metaTitle, description: metaDescription });
   const relatedBlogPosts = RELATED_BLOG_POSTS[slug];
@@ -108,6 +108,28 @@ export default function TuitionLandingPage({ data }) {
                   </div>
                 ))}
               </dl>
+            </>
+          )}
+
+          {/* Optional comparison table (country pages). */}
+          {compare && (
+            <>
+              <h2>{compare.heading}</h2>
+              <div className="table-scroll">
+                <table className="board-table">
+                  <thead>
+                    <tr>{compare.columns.map((c) => <th key={c || 'feature'} scope="col">{c}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {compare.rows.map(([label, ...cells]) => (
+                      <tr key={label}>
+                        <th scope="row">{label}</th>
+                        {cells.map((cell, i) => <td key={compare.columns[i + 1]}>{cell}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             </>
           )}
 

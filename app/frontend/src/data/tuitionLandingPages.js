@@ -481,6 +481,21 @@ export const SUBJECT_PAGES = [
   },
 ];
 
+// Shown on the four country pages. Wording about other formats describes the
+// format itself, not any named provider — keep it that way.
+const NRI_COMPARE = {
+  heading: 'One-on-one tuition compared with group batches and recorded courses',
+  columns: ['', 'Viha Kids (live one-on-one)', 'Live group batches', 'Recorded video courses'],
+  rows: [
+    ['Class format', 'Live, one tutor and one child', 'Live, one teacher shared by a batch of children', 'Recorded lessons, no live teacher'],
+    ['What is taught', 'Your child’s own school material, or their CBSE, ICSE or State Board textbook', 'One plan for the whole batch', 'One fixed course for every child'],
+    ['Pace', 'Set by your child; the tutor goes back over a gap before moving on', 'Set by the batch', 'Set by your child, with no one to ask'],
+    ['Hindi and Kannada', 'Taught as a second language: reading, writing and speaking, corrected in every class', 'Speaking and reading time is shared across the batch', 'No one listens to your child read or speak'],
+    ['Class times', 'Fixed with you, around your time zone', 'Batch timings set by the provider', 'Any time'],
+    ['Starting and paying', 'Free 30-minute demo, then monthly billing with no annual contract', 'Varies by provider', 'Varies by provider'],
+  ],
+};
+
 export const COUNTRY_PAGES = [
   {
     slug: 'online-tuition-usa',
@@ -490,7 +505,7 @@ export const COUNTRY_PAGES = [
     metaDescription: 'Online CBSE, ICSE and State Board tuition for Indian families in the USA: English, Hindi, Math, Science and Kannada, at US-friendly times. Free demo.',
     eyebrow: 'USA · NRI Families',
     h1: 'CBSE & ICSE Online Tuition for Indian Students in the USA',
-    lead: 'Yes — a child in the USA can study the CBSE, ICSE or State Board syllabus, and learn to read and write Hindi or Kannada, with a tutor in India. Viha Kids teaches live one-on-one online classes for Classes 1 to 10, at times fixed around your US time zone.',
+    lead: 'Viha Kids teaches live one-on-one online classes from Bengaluru for Indian children in the USA, in Classes 1 to 10. A child following CBSE, ICSE or a State Board is taught from that textbook; a child in a US school gets Maths and Science help from their own school material. Hindi and Kannada are taught as second languages, at times fixed around your US time zone, after a free 30-minute demo.',
     paragraphs: [
       'Many Indian families in the USA want their children to stay fluent in the CBSE or ICSE syllabus — whether because the family plans to move back to India, a sibling is still studying there, or the child is enrolled in an India-based school remotely. Doing that from another time zone, with a tutor who actually knows both curricula, isn\'t always easy to find locally.',
       'Because our tutors teach from India, an early-evening class back home (around 6–8pm IST) lands in the morning or midday across US time zones — well before or around the start of a US school day, with no need to keep a child up late. Alongside CBSE/ICSE subjects, we also teach Hindi and Kannada as a genuine second language for children growing up mostly speaking English, so that connection to home doesn\'t fade.',
@@ -502,13 +517,14 @@ export const COUNTRY_PAGES = [
       'One-on-one, live and online — no travel needed on either side',
     ],
     showBoardBadges: true,
+    compare: NRI_COMPARE,
     snapshot: {
       heading: 'Tuition for families in the USA at a glance',
       facts: [
         ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
         ['Classes', 'Classes 1 to 10'],
         ['Subjects', 'English, Hindi, Maths, Science and Kannada'],
-        ['Boards', 'CBSE, ICSE and State Board, taught from your child’s own textbook'],
+        ['Curriculum', 'CBSE, ICSE and State Board, taught from your child’s own textbook. For a child in a US school: Maths and Science from their own school material.'],
         ['Class times', 'Fixed with you after the demo. An early-evening class in India falls in the morning in the USA.'],
         ['Booking', 'US phone numbers (+1) are accepted on the booking form'],
         ['Schedule and fees', '8 or more classes a month, billed monthly per subject. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
@@ -524,7 +540,7 @@ export const COUNTRY_PAGES = [
     metaDescription: 'Online CBSE, ICSE and State Board tuition for Indian families in Dubai, Abu Dhabi and the UAE: English, Hindi, Math, Science and Kannada. Free demo.',
     eyebrow: 'UAE · NRI Families',
     h1: 'CBSE & ICSE Online Tuition for Indian Students in the UAE',
-    lead: 'Viha Kids teaches Indian students in the UAE live, one-on-one and online, following the CBSE, ICSE or State Board textbook their school uses. The UAE is only ninety minutes behind India, so classes fit a normal after-school evening in Dubai, Abu Dhabi or Sharjah.',
+    lead: 'Viha Kids teaches live one-on-one online classes from Bengaluru for Indian children in the UAE, in Classes 1 to 10. A child following CBSE, ICSE or a State Board is taught from that textbook; a child in a British or American curriculum school gets Maths and Science help from their own school material. Hindi and Kannada are taught as second languages, at times fixed around UAE time, after a free 30-minute demo.',
     paragraphs: [
       'The UAE is home to one of the largest Indian communities outside India, and many children there are already enrolled in CBSE- or ICSE-affiliated Indian schools in Dubai, Abu Dhabi and Sharjah. A tutor who teaches the same syllabus, in the same kind of evening slot a family would use back in India, makes staying on top of schoolwork straightforward rather than one more thing to schedule around.',
       'Because the UAE is just an hour and a half behind India, a class at 6pm in Dubai is only 7:30pm in India — well within a normal after-school tutoring slot, no early mornings or late nights required. We teach the full range of subjects, including Kannada and Hindi for families keeping those languages alive at home.',
@@ -536,13 +552,14 @@ export const COUNTRY_PAGES = [
       'One-on-one, live and online — no travel needed on either side',
     ],
     showBoardBadges: true,
+    compare: NRI_COMPARE,
     snapshot: {
       heading: 'Tuition for families in the UAE at a glance',
       facts: [
         ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
         ['Classes', 'Classes 1 to 10'],
         ['Subjects', 'English, Hindi, Maths, Science and Kannada'],
-        ['Boards', 'CBSE, ICSE and State Board, taught from your child’s own textbook'],
+        ['Curriculum', 'CBSE, ICSE and State Board, taught from your child’s own textbook. For a child in a British or American curriculum school: Maths and Science from their own school material.'],
         ['Class times', 'After-school evening slots. A 6pm class in Dubai is 7:30pm in India.'],
         ['Booking', 'UAE phone numbers (+971) are accepted on the booking form'],
         ['Schedule and fees', '8 or more classes a month, billed monthly per subject. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
@@ -558,7 +575,7 @@ export const COUNTRY_PAGES = [
     metaDescription: 'Online CBSE, ICSE and State Board tuition for Indian families in the UK: English, Hindi, Math, Science and Kannada, timed after the school day. Free demo.',
     eyebrow: 'UK · NRI Families',
     h1: 'CBSE & ICSE Online Tuition for Indian Students in the UK',
-    lead: 'Viha Kids teaches Indian students in the UK live, one-on-one and online: the CBSE, ICSE or State Board syllabus, and Hindi or Kannada reading and writing. Classes are taught from India and timed around the end of the UK school day.',
+    lead: 'Viha Kids teaches live one-on-one online classes from Bengaluru for Indian children in the UK, in Classes 1 to 10. A child following CBSE, ICSE or a State Board is taught from that textbook; a child in a UK school gets Maths and Science help from their own school material. Hindi and Kannada are taught as second languages, at times fixed around UK time, after a free 30-minute demo.',
     paragraphs: [
       'Some of the Indian families we work with in the UK have children who split time between British schooling and staying current with the CBSE or ICSE syllabus — often because of a planned move back to India, or because grandparents and cousins are still studying there. Others simply want their children to keep reading and writing Hindi or Kannada fluently, rather than losing it to daily life in English.',
       'India is four-and-a-half to five-and-a-half hours ahead of the UK depending on the season, which puts a late-afternoon or early-evening India-time class right around the end of the UK school day — an easy slot to fit in without disrupting homework or dinner. Our tutors teach the exact CBSE/ICSE/State Board syllabus, not a generic equivalent.',
@@ -570,13 +587,14 @@ export const COUNTRY_PAGES = [
       'One-on-one, live and online — no travel needed on either side',
     ],
     showBoardBadges: true,
+    compare: NRI_COMPARE,
     snapshot: {
       heading: 'Tuition for families in the UK at a glance',
       facts: [
         ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
         ['Classes', 'Classes 1 to 10'],
         ['Subjects', 'English, Hindi, Maths, Science and Kannada'],
-        ['Boards', 'CBSE, ICSE and State Board, taught from your child’s own textbook'],
+        ['Curriculum', 'CBSE, ICSE and State Board, taught from your child’s own textbook. For a child in a UK school: Maths and Science from their own school material.'],
         ['Class times', 'Around the end of the UK school day. India is four and a half to five and a half hours ahead, depending on the season.'],
         ['Booking', 'UK phone numbers (+44) are accepted on the booking form'],
         ['Schedule and fees', '8 or more classes a month, billed monthly per subject. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
@@ -592,7 +610,7 @@ export const COUNTRY_PAGES = [
     metaDescription: 'Online CBSE, ICSE and State Board tuition for Indian families in Singapore: English, Hindi, Math, Science and Kannada, timed for your evening. Free demo.',
     eyebrow: 'Singapore · NRI Families',
     h1: 'CBSE & ICSE Online Tuition for Indian Students in Singapore',
-    lead: 'Viha Kids teaches Indian students in Singapore live, one-on-one and online, from the CBSE, ICSE or State Board textbook their school uses. Singapore is two and a half hours ahead of India, so classes fit a Singapore evening.',
+    lead: 'Viha Kids teaches live one-on-one online classes from Bengaluru for Indian children in Singapore, in Classes 1 to 10. A child following CBSE, ICSE or a State Board is taught from that textbook; a child in a Singapore or international school gets Maths and Science help from their own school material. Hindi and Kannada are taught as second languages, at times fixed around Singapore time, after a free 30-minute demo.',
     paragraphs: [
       'Singapore has a large, well-established Indian community, and many children there already attend CBSE-affiliated Indian international schools. Even so, a large class size and an unfamiliar accent or teaching style can leave gaps — especially in Mathematics and Science, where one missed step early on tends to compound.',
       'Singapore runs two-and-a-half hours ahead of India, so a comfortable after-dinner slot in Singapore — say 7 or 7:30pm — is only late afternoon in India, a normal tutoring hour on our end too. We also teach Hindi and Kannada for families who want their children reading and writing confidently in their mother tongue, not just speaking it at home.',
@@ -604,13 +622,14 @@ export const COUNTRY_PAGES = [
       'Hindi and Kannada taught for real reading and writing fluency',
     ],
     showBoardBadges: true,
+    compare: NRI_COMPARE,
     snapshot: {
       heading: 'Tuition for families in Singapore at a glance',
       facts: [
         ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
         ['Classes', 'Classes 1 to 10'],
         ['Subjects', 'English, Hindi, Maths, Science and Kannada'],
-        ['Boards', 'CBSE, ICSE and State Board, taught from your child’s own textbook'],
+        ['Curriculum', 'CBSE, ICSE and State Board, taught from your child’s own textbook. For a child in a Singapore or international school: Maths and Science from their own school material.'],
         ['Class times', 'Singapore evening slots. A 7pm class in Singapore is 4:30pm in India.'],
         ['Booking', 'Singapore phone numbers (+65) are accepted on the booking form'],
         ['Schedule and fees', '8 or more classes a month, billed monthly per subject. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
