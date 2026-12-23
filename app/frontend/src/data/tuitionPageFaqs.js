@@ -289,6 +289,66 @@ export const TUITION_PAGE_FAQS = {
       a: 'Yes. Our free printable Kannada Varnamale tracing worksheet covers all the vowels and consonants.',
     },
   ],
+  'online-kannada-classes-uk': [
+    {
+      q: 'Can my child learn Kannada online from the UK?',
+      a: 'Yes. Viha Kids teaches live 1-on-1 Kannada classes on a video link, with native Kannada-speaking tutors in Bengaluru. Class times are fixed around UK time.',
+    },
+    {
+      q: 'My child understands Kannada but cannot read or write it. Where do you start?',
+      a: 'We start from the Varnamale, the Kannada alphabet, then kagunita, simple words and reading aloud. Because your child already understands the language, reading usually comes faster.',
+    },
+    {
+      q: 'We do not speak much Kannada at home. Can my child still learn?',
+      a: 'Yes. The tutor explains in English where needed and builds speaking, reading and writing step by step, with conversation practice in every class.',
+    },
+    {
+      q: 'What time are the classes for UK families?',
+      a: 'India is 4 hours 30 minutes ahead of the UK in British Summer Time and 5 hours 30 minutes ahead in winter. Most UK families choose a late-afternoon slot between 3pm and 5pm or a weekend morning.',
+    },
+    {
+      q: 'We may move back to Karnataka. Can you prepare my child for school Kannada?',
+      a: 'Yes. We teach from the Kannada textbook for Karnataka State Board, CBSE or ICSE, covering grammar, comprehension, prose and poems for your child’s class.',
+    },
+    {
+      q: 'What do Kannada classes cost?',
+      a: 'The first class is a free 30-minute demo, with no payment details taken. Regular classes are a simple monthly fee for 8 or more classes, with no other commitment. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, and we share the exact fee on WhatsApp after the demo.',
+    },
+    {
+      q: 'Are there free Kannada practice sheets?',
+      a: 'Yes. Our free printable Kannada Varnamale tracing worksheet covers all the vowels and consonants.',
+    },
+  ],
+  'online-kannada-classes-singapore': [
+    {
+      q: 'Can my child learn Kannada online from Singapore?',
+      a: 'Yes. Viha Kids teaches live 1-on-1 Kannada classes on a video link, with native Kannada-speaking tutors in Bengaluru. Class times are fixed around Singapore time.',
+    },
+    {
+      q: 'My child understands Kannada but cannot read or write it. Where do you start?',
+      a: 'We start from the Varnamale, the Kannada alphabet, then kagunita, simple words and reading aloud. Because your child already understands the language, reading usually comes faster.',
+    },
+    {
+      q: 'We do not speak much Kannada at home. Can my child still learn?',
+      a: 'Yes. The tutor explains in English where needed and builds speaking, reading and writing step by step, with conversation practice in every class.',
+    },
+    {
+      q: 'What time are the classes for Singapore families?',
+      a: 'Singapore is 2 hours 30 minutes ahead of India, so a 7pm class in Singapore is 4:30pm in India. Most Singapore families choose an evening class between 4pm and 8pm or a weekend morning.',
+    },
+    {
+      q: 'We may move back to Karnataka. Can you prepare my child for school Kannada?',
+      a: 'Yes. We teach from the Kannada textbook for Karnataka State Board, CBSE or ICSE, covering grammar, comprehension, prose and poems for your child’s class.',
+    },
+    {
+      q: 'What do Kannada classes cost?',
+      a: 'The first class is a free 30-minute demo, with no payment details taken. Regular classes are a simple monthly fee for 8 or more classes, with no other commitment. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, and we share the exact fee on WhatsApp after the demo.',
+    },
+    {
+      q: 'Are there free Kannada practice sheets?',
+      a: 'Yes. Our free printable Kannada Varnamale tracing worksheet covers all the vowels and consonants.',
+    },
+  ],
   'online-hindi-classes-usa': [
     {
       q: 'Can my child learn Hindi online from the USA?',
