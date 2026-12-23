@@ -22,7 +22,9 @@ const RELATED_BLOG_POSTS = {
   'math-online-tuition': [{ to: '/blog-choosing-online-math-tutor.html', label: 'How to Choose the Right Online Math Tutor for Your Child' }, { to: '/class-7-8-linear-equations-worksheet', label: 'Free Class 7–8 linear equations worksheet' }, { to: '/class-10-quadratic-equations-worksheet', label: 'Free Class 10 quadratic equations worksheet' }],
   'science-online-tuition': [{ to: '/blog-science-learning-tips.html', label: 'How to Help Your Child Understand Science — Not Just Memorise It' }, { to: '/class-9-motion-numericals-worksheet', label: 'Free Class 9 motion numericals worksheet' }, { to: '/class-10-balancing-chemical-equations-worksheet', label: 'Free Class 10 chemical equations worksheet' }],
   'english-online-tuition': [{ to: '/blog-english-grammar-basics.html', label: 'English Grammar Basics for Kids: Parts of Speech & Present Tense' }, { to: '/english-alphabet-tracing-worksheet', label: 'Free English A to Z tracing worksheet' }, { to: '/class-5-8-english-tenses-worksheet', label: 'Free English tenses worksheet' }],
-  'kannada-online-tuition': [{ to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }, { to: '/kannada-alphabet-tracing-worksheet', label: 'Free Kannada Varnamale tracing worksheet' }],
+  'kannada-online-tuition': [{ to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }, { to: '/kannada-alphabet-tracing-worksheet', label: 'Free Kannada Varnamale tracing worksheet' }, { to: '/online-kannada-classes-usa', label: 'Online Kannada classes for kids in the USA' }],
+  'online-tuition-usa': [{ to: '/online-kannada-classes-usa', label: 'Online Kannada classes for kids in the USA' }, { to: '/kannada-online-tuition', label: 'Kannada online tuition for Classes 1–10' }],
+  'online-kannada-classes-usa': [{ to: '/kannada-alphabet-tracing-worksheet', label: 'Free Kannada Varnamale tracing worksheet' }, { to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }, { to: '/kannada-online-tuition', label: 'Kannada online tuition for Classes 1–10' }, { to: '/online-tuition-usa', label: 'Online tuition for Indian students in the USA' }],
   'hindi-online-tuition': [{ to: '/blog-cbse-icse-state-board-kannada-hindi.html', label: 'CBSE, ICSE and State Board: Meaning in Kannada, Explained for Parents' }, { to: '/hindi-varnamala-tracing-worksheet', label: 'Free Hindi Varnamala tracing worksheet' }],
   'online-tuition-class-9': [{ to: '/blog-exam-stress-confidence.html', label: 'How to Help Your Child Build Real Confidence, Not Just Chase Marks' }, { to: '/class-9-motion-numericals-worksheet', label: 'Free Class 9 motion numericals worksheet' }],
   'online-tuition-class-10': [{ to: '/blog-exam-stress-confidence.html', label: 'How to Help Your Child Build Real Confidence, Not Just Chase Marks' }, { to: '/class-10-quadratic-equations-worksheet', label: 'Free Class 10 quadratic equations worksheet' }, { to: '/class-10-trigonometry-worksheet', label: 'Free Class 10 trigonometry worksheet' }, { to: '/class-10-balancing-chemical-equations-worksheet', label: 'Free Class 10 chemical equations worksheet' }],
@@ -62,13 +64,14 @@ function RelatedLinks({ label, items, currentSlug }) {
 // A parent on a country page almost certainly has that country's number.
 const PAGE_PHONE_CODE = {
   'online-tuition-usa': '+1',
+  'online-kannada-classes-usa': '+1',
   'online-tuition-uae': '+971',
   'online-tuition-uk': '+44',
   'online-tuition-singapore': '+65',
 };
 
 export default function TuitionLandingPage({ data }) {
-  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare } = data;
+  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare, sections, highlightsHeading } = data;
 
   useDocumentHead({ title: metaTitle, description: metaDescription });
   const relatedBlogPosts = RELATED_BLOG_POSTS[slug];
@@ -133,7 +136,15 @@ export default function TuitionLandingPage({ data }) {
             </>
           )}
 
-          <h2>Why parents choose Viha Kids for this</h2>
+          {/* Optional extra sections (e.g. class timings by time zone). */}
+          {sections?.map((s) => (
+            <div key={s.heading}>
+              <h2>{s.heading}</h2>
+              {s.paragraphs.map((p) => <p key={p.slice(0, 24)}>{p}</p>)}
+            </div>
+          ))}
+
+          <h2>{highlightsHeading || 'Why parents choose Viha Kids for this'}</h2>
           <ul>
             {highlights.map((h) => <li key={h.slice(0, 24)}>{h}</li>)}
           </ul>

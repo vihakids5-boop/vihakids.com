@@ -229,6 +229,36 @@ export const TUITION_PAGE_FAQS = {
       a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
     },
   ],
+  'online-kannada-classes-usa': [
+    {
+      q: 'Can my child learn Kannada online from the USA?',
+      a: 'Yes. Viha Kids teaches live 1-on-1 Kannada classes on a video link, with native Kannada-speaking tutors in Bengaluru. Class times are fixed around your US time zone.',
+    },
+    {
+      q: 'My child understands Kannada but cannot read or write it. Where do you start?',
+      a: 'We start from the Varnamale, the Kannada alphabet, then kagunita, simple words and reading aloud. Because your child already understands the language, reading usually comes faster.',
+    },
+    {
+      q: 'We do not speak much Kannada at home. Can my child still learn?',
+      a: 'Yes. The tutor explains in English where needed and builds speaking, reading and writing step by step, with conversation practice in every class.',
+    },
+    {
+      q: 'What time are the classes for US families?',
+      a: 'India is about 9 hours 30 minutes ahead of Eastern time and 12 hours 30 minutes ahead of Pacific time. Most US families choose early morning before school or weekend mornings.',
+    },
+    {
+      q: 'We may move back to Karnataka. Can you prepare my child for school Kannada?',
+      a: 'Yes. We teach from the Kannada textbook for Karnataka State Board, CBSE or ICSE, covering grammar, comprehension, prose and poems for your child’s class.',
+    },
+    {
+      q: 'What do Kannada classes cost?',
+      a: 'The first class is a free 30-minute demo, with no payment details taken. Regular classes are a simple monthly fee for 8 or more classes, with no other commitment. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, and we share the exact fee on WhatsApp after the demo.',
+    },
+    {
+      q: 'Are there free Kannada practice sheets?',
+      a: 'Yes. Our free printable Kannada Varnamale tracing worksheet covers all the vowels and consonants.',
+    },
+  ],
 };
 
 export function buildTuitionFaqJsonLd(faqs) {
