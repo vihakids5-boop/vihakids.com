@@ -798,6 +798,59 @@ export const COUNTRY_PAGES = [
       'Free 30-minute demo before you decide',
     ],
   },
+  {
+    slug: 'online-hindi-classes-uae',
+    category: 'country',
+    country: 'UAE',
+    metaTitle: 'Online Hindi Classes for Kids in the UAE | Viha Kids',
+    metaDescription: 'Live 1-on-1 online Hindi classes for kids in the UAE with tutors from Bengaluru. Reading, writing and speaking from the Varnamala up. Free demo.',
+    eyebrow: 'Hindi · UAE · NRI Families',
+    h1: 'Online Hindi Classes for Kids in the UAE',
+    lead: 'Viha Kids teaches Hindi online to children in the UAE, one child at a time, with tutors based in Bengaluru. Classes are live, 1-on-1, and suit children in Classes 1 to 10 who are growing up away from India. Class times are fixed around UAE time, after a free 30-minute demo.',
+    paragraphs: [
+      'Many Indian families in Dubai, Abu Dhabi and Sharjah want their children to read, write and speak Hindi, not only follow a few words of it. That is hard when the language is rarely practised outside the home, or not spoken at home at all. We start from the Varnamala, the Hindi alphabet, and build reading, writing and speaking step by step, explaining in English wherever a child needs it.',
+      'Some families want Hindi so their child can talk to grandparents and relatives. Others have a child studying Hindi as a second language in a CBSE or ICSE school in the UAE, or plan to move back to India. We teach both: everyday Hindi for children learning at home, and the school Hindi textbook, chapter by chapter, for children who study it at school.',
+    ],
+    snapshot: {
+      heading: 'Hindi classes for kids in the UAE at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
+        ['Who it is for', 'Children in Classes 1 to 10 living in the UAE, from complete beginners to children who speak Hindi but cannot read or write it'],
+        ['How it is taught', 'With extra patience for children who do not speak Hindi at home, and explanations in English where needed'],
+        ['What is taught', 'Varnamala, matras, reading aloud, handwriting, everyday conversation, and school Hindi from your child’s own textbook'],
+        ['Class times', 'Fixed with you after the demo. A 6pm class in Dubai is 7:30pm in India.'],
+        ['Booking', 'UAE phone numbers (+971) are accepted on the booking form'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, at a time that suits you'],
+      ],
+    },
+    compare: {
+      heading: 'What your child will learn',
+      columns: ['Level', 'What we teach'],
+      rows: [
+        ['Beginner', 'Varnamala (swar and vyanjan), matras, simple words, greetings and everyday phrases'],
+        ['Reading and writing', 'Simple sentences, reading aloud, handwriting, short stories and rhymes'],
+        ['Speaking', 'Conversation practice in every class, so a child can speak with grandparents and family'],
+        ['School Hindi', 'Grammar (vyakaran), comprehension passages, vocabulary, and paragraph and letter writing, for children who study Hindi at school'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Class timings for UAE time',
+        paragraphs: [
+          'India is 1 hour 30 minutes ahead of the UAE, so almost any after-school hour works: a 6pm class in Dubai, Abu Dhabi or Sharjah is 7:30pm in India. Two patterns work well: a morning class before school, or an evening class between 4pm and 8pm UAE time. Weekend timings are flexible.',
+        ],
+      },
+    ],
+    highlightsHeading: 'Why parents in the UAE choose Viha Kids for Hindi',
+    highlights: [
+      'One tutor and one child, so your child speaks and reads in every class',
+      'Built for children who do not speak Hindi at home',
+      'Only a 90-minute time difference, so normal after-school slots work',
+      'Free printable Hindi Varnamala tracing worksheet for practice at home',
+      'Free 30-minute demo before you decide',
+    ],
+  },
 ];
 
 export const CITY_PAGES = [

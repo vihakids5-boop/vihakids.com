@@ -319,6 +319,36 @@ export const TUITION_PAGE_FAQS = {
       a: 'Yes. Our free printable Hindi Varnamala tracing worksheet covers all the vowels and consonants, and the joined letters.',
     },
   ],
+  'online-hindi-classes-uae': [
+    {
+      q: 'Can my child learn Hindi online from the UAE?',
+      a: 'Yes. Viha Kids teaches live 1-on-1 Hindi classes on a video link, with tutors in Bengaluru. Class times are fixed around UAE time.',
+    },
+    {
+      q: 'My child understands some Hindi but cannot read or write it. Where do you start?',
+      a: 'We start from the Varnamala, the Hindi alphabet, then matras, simple words and reading aloud. A child who already understands some Hindi usually picks up reading faster.',
+    },
+    {
+      q: 'We do not speak Hindi at home. Can my child still learn?',
+      a: 'Yes. Our Hindi classes are built for children who do not speak it at home. The tutor explains in English where needed and builds speaking, reading and writing step by step.',
+    },
+    {
+      q: 'What time are the classes for UAE families?',
+      a: 'India is 1 hour 30 minutes ahead of the UAE, so a 6pm class in Dubai is 7:30pm in India. Most UAE families choose a morning class before school or an evening class between 4pm and 8pm.',
+    },
+    {
+      q: 'My child studies Hindi at a CBSE or ICSE school in the UAE. Can you teach from the school textbook?',
+      a: 'Yes. We teach from your child’s own Hindi textbook, chapter by chapter, covering grammar, comprehension, and paragraph and letter writing for your child’s class.',
+    },
+    {
+      q: 'What do Hindi classes cost?',
+      a: 'The first class is a free 30-minute demo, with no payment details taken. Regular classes are a simple monthly fee for 8 or more classes, with no other commitment. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, and we share the exact fee on WhatsApp after the demo.',
+    },
+    {
+      q: 'Are there free Hindi practice sheets?',
+      a: 'Yes. Our free printable Hindi Varnamala tracing worksheet covers all the vowels and consonants, and the joined letters.',
+    },
+  ],
 };
 
 export function buildTuitionFaqJsonLd(faqs) {
