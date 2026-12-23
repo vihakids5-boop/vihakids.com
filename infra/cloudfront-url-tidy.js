@@ -42,6 +42,8 @@ var ROUTES = {
   '/math-online-tuition': 1,
   '/morning-online-tuition-homeschool': 1,
   '/nios-class-10-math-online-classes': 1,
+  '/online-hindi-classes-usa': 1,
+  '/online-kannada-classes-uae': 1,
   '/online-kannada-classes-usa': 1,
   '/online-tuition-ahmedabad': 1,
   '/online-tuition-bengaluru': 1,

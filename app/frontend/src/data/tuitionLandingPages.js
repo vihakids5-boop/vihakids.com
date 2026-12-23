@@ -692,6 +692,112 @@ export const COUNTRY_PAGES = [
       'Free 30-minute demo before you decide',
     ],
   },
+  {
+    slug: 'online-kannada-classes-uae',
+    category: 'country',
+    country: 'UAE',
+    metaTitle: 'Online Kannada Classes for Kids in the UAE | Viha Kids',
+    metaDescription: 'Live 1-on-1 online Kannada classes for kids in the UAE with native Kannada-speaking tutors from Bengaluru. Reading, writing and speaking. Free demo.',
+    eyebrow: 'Kannada · UAE · NRI Families',
+    h1: 'Online Kannada Classes for Kids in the UAE',
+    lead: 'Viha Kids teaches Kannada online to children in the UAE, one child at a time, with native Kannada-speaking tutors based in Bengaluru. Classes are live, 1-on-1, and suit children in Classes 1 to 10 who are growing up away from Karnataka. Class times are fixed around UAE time, after a free 30-minute demo.',
+    paragraphs: [
+      'Many Kannada families in Dubai, Abu Dhabi and Sharjah want their children to read, write and speak Kannada, not only understand it. That is hard when the language is heard at home but rarely practised. We start from the Varnamale, the Kannada alphabet, and build reading, writing and speaking step by step, explaining in English wherever a child needs it.',
+      'Some families want Kannada so their child can talk to grandparents. Others plan to move back to Karnataka and need their child ready for Kannada as a school subject. We teach both: everyday Kannada for children learning at home, and the school textbook for children who will join a Karnataka State Board, CBSE or ICSE school.',
+    ],
+    snapshot: {
+      heading: 'Kannada classes for kids in the UAE at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
+        ['Who it is for', 'Children in Classes 1 to 10 living in the UAE, from complete beginners to children who speak Kannada but cannot read or write it'],
+        ['Tutors', 'Native Kannada speakers, who explain in English where a child needs it'],
+        ['What is taught', 'Varnamale, kagunita, reading aloud, handwriting, everyday conversation, and school Kannada for families returning to India'],
+        ['Class times', 'Fixed with you after the demo. A 6pm class in Dubai is 7:30pm in India.'],
+        ['Booking', 'UAE phone numbers (+971) are accepted on the booking form'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, with a native Kannada-speaking tutor, at a time that suits you'],
+      ],
+    },
+    compare: {
+      heading: 'What your child will learn',
+      columns: ['Level', 'What we teach'],
+      rows: [
+        ['Beginner', 'Varnamale (swaragalu and vyanjanagalu), kagunita, simple words, greetings and everyday phrases'],
+        ['Reading and writing', 'Simple sentences, reading aloud, handwriting, short stories and rhymes'],
+        ['Speaking', 'Conversation practice in every class, so a child can speak with grandparents and family'],
+        ['School Kannada', 'Grammar (vyakarana), comprehension, prose and poems from the textbook, for children who will study Kannada at school in India'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Class timings for UAE time',
+        paragraphs: [
+          'India is 1 hour 30 minutes ahead of the UAE, so almost any after-school hour works: a 6pm class in Dubai, Abu Dhabi or Sharjah is 7:30pm in India. Two patterns work well: a morning class before school, or an evening class between 4pm and 8pm UAE time. Weekend timings are flexible.',
+        ],
+      },
+    ],
+    highlightsHeading: 'Why parents in the UAE choose Viha Kids for Kannada',
+    highlights: [
+      'One tutor and one child, so your child speaks and reads in every class',
+      'Native Kannada-speaking tutors from Bengaluru',
+      'Only a 90-minute time difference, so normal after-school slots work',
+      'Free printable Kannada Varnamale tracing worksheet for practice at home',
+      'Free 30-minute demo before you decide',
+    ],
+  },
+  {
+    slug: 'online-hindi-classes-usa',
+    category: 'country',
+    country: 'USA',
+    metaTitle: 'Online Hindi Classes for Kids in the USA | Viha Kids',
+    metaDescription: 'Live 1-on-1 online Hindi classes for kids in the USA with tutors from Bengaluru. Reading, writing and speaking from the Varnamala up. Free demo.',
+    eyebrow: 'Hindi · USA · NRI Families',
+    h1: 'Online Hindi Classes for Kids in the USA',
+    lead: 'Viha Kids teaches Hindi online to children in the USA, one child at a time, with tutors based in Bengaluru. Classes are live, 1-on-1, and suit children in Classes 1 to 10 who are growing up speaking mostly English. Class times are fixed around your US time zone, after a free 30-minute demo.',
+    paragraphs: [
+      'Many Indian families in the USA want their children to read, write and speak Hindi, not only follow a few words of it. That is hard when the language is rarely practised outside the home, or not spoken at home at all. We start from the Varnamala, the Hindi alphabet, and build reading, writing and speaking step by step, explaining in English wherever a child needs it.',
+      'Some families want Hindi so their child can talk to grandparents and relatives. Others plan to move back to India and need their child ready for Hindi as a school subject. We teach both: everyday Hindi for children learning at home, and the school textbook for children who will join a CBSE, ICSE or State Board school.',
+    ],
+    snapshot: {
+      heading: 'Hindi classes for kids in the USA at a glance',
+      facts: [
+        ['Format', 'Live 1-on-1 online classes (one tutor, one child) on a simple video link. No app to install.'],
+        ['Who it is for', 'Children in Classes 1 to 10 living in the USA, from complete beginners to children who speak Hindi but cannot read or write it'],
+        ['How it is taught', 'With extra patience for children who do not speak Hindi at home, and explanations in English where needed'],
+        ['What is taught', 'Varnamala, matras, reading aloud, handwriting, everyday conversation, and school Hindi for families returning to India'],
+        ['Class times', 'Fixed with you after the demo. An early-evening class in India falls in the morning in the USA.'],
+        ['Booking', 'US phone numbers (+1) are accepted on the booking form'],
+        ['Schedule and fees', '8 or more classes a month, billed monthly. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. No registration fee and no long-term commitment.'],
+        ['Free demo', '30 minutes, at a time that suits you'],
+      ],
+    },
+    compare: {
+      heading: 'What your child will learn',
+      columns: ['Level', 'What we teach'],
+      rows: [
+        ['Beginner', 'Varnamala (swar and vyanjan), matras, simple words, greetings and everyday phrases'],
+        ['Reading and writing', 'Simple sentences, reading aloud, handwriting, short stories and rhymes'],
+        ['Speaking', 'Conversation practice in every class, so a child can speak with grandparents and family'],
+        ['School Hindi', 'Grammar (vyakaran), comprehension passages, vocabulary, and paragraph and letter writing, for children who will study Hindi at school in India'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Class timings for US time zones',
+        paragraphs: [
+          'India is about 9 hours 30 minutes ahead of US Eastern time and about 12 hours 30 minutes ahead of Pacific time, shifting by an hour with daylight saving. Two patterns work well: early morning before school in the USA, which is a normal Indian evening, or weekend mornings.',
+        ],
+      },
+    ],
+    highlightsHeading: 'Why parents in the USA choose Viha Kids for Hindi',
+    highlights: [
+      'One tutor and one child, so your child speaks and reads in every class',
+      'Built for children who do not speak Hindi at home',
+      'Class times chosen around your US time zone',
+      'Free printable Hindi Varnamala tracing worksheet for practice at home',
+      'Free 30-minute demo before you decide',
+    ],
+  },
 ];
 
 export const CITY_PAGES = [
