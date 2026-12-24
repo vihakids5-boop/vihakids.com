@@ -150,7 +150,7 @@ export default function KannadaAlphabetWorksheetPage() {
           For children who are still reading noticeably slower than their grade level, our{' '}
           <Link to="/blog-kannada-reading-tips.html">5 tips for building Kannada reading confidence at home</Link>{' '}
           is a good next step — and for one-on-one support from native-speaker tutors, see{' '}
-          <Link to="/kannada-online-tuition">online Kannada tuition for Classes 1–10</Link>.
+          <Link to="/kannada-online-tuition">online Kannada classes for kids</Link>.
         </p>
         <Link className="btn btn-primary" to="/register">Book a free demo class</Link>
       </div>

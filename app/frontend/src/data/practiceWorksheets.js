@@ -345,7 +345,7 @@ export const PRACTICE_WORKSHEETS = {
     subtitle: 'Long multiplication, division with remainders and word problems',
     minutes: 40,
     intro: 'Show your working in the space given. Check each division by multiplying back: quotient × divisor + remainder = dividend.',
-    tuition: { to: '/math-online-tuition', label: 'online Math tuition' },
+    tuition: { to: '/math-online-tuition', label: 'online maths tuition for kids' },
     sections: [
       {
         type: 'problems',
@@ -390,7 +390,7 @@ export const PRACTICE_WORKSHEETS = {
     subtitle: 'Simplify, add, subtract, multiply, divide and convert',
     minutes: 45,
     intro: 'Give fraction answers in their simplest form. Write improper fractions as mixed numbers.',
-    tuition: { to: '/math-online-tuition', label: 'online Math tuition' },
+    tuition: { to: '/math-online-tuition', label: 'online maths tuition for kids' },
     sections: [
       {
         type: 'rule',
@@ -480,7 +480,7 @@ export const PRACTICE_WORKSHEETS = {
     subtitle: 'Positive and negative numbers, order of operations',
     minutes: 40,
     intro: 'Watch the signs carefully. For BODMAS, solve Brackets first, then Orders (powers), then Division and Multiplication from left to right, then Addition and Subtraction from left to right.',
-    tuition: { to: '/math-online-tuition', label: 'online Math tuition' },
+    tuition: { to: '/math-online-tuition', label: 'online maths tuition for kids' },
     sections: [
       {
         type: 'rule',
@@ -534,7 +534,7 @@ export const PRACTICE_WORKSHEETS = {
     subtitle: 'Equations in one variable',
     minutes: 50,
     intro: 'An equation is like a balance: whatever you do to one side, do to the other. Check every answer by putting it back into the equation.',
-    tuition: { to: '/math-online-tuition', label: 'online Math tuition' },
+    tuition: { to: '/math-online-tuition', label: 'online maths tuition for kids' },
     sections: [
       {
         type: 'problems',

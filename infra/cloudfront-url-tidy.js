@@ -76,6 +76,7 @@ var ROUTES = {
   '/online-tuition-mumbai': 1,
   '/online-tuition-mysuru': 1,
   '/online-tuition-nagpur': 1,
+  '/online-tuition-nri-kids': 1,
   '/online-tuition-patna': 1,
   '/online-tuition-pune': 1,
   '/online-tuition-singapore': 1,

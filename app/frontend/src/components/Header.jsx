@@ -131,7 +131,7 @@ export default function Header() {
 
               <div className="mega-col">
                 <p className="mega-heading">Tuition abroad</p>
-                {COUNTRY_PAGES.map((p) => (
+                {COUNTRY_PAGES.filter((p) => !p.navLabel).map((p) => (
                   <NavLink key={p.slug} href={`/${p.slug}`} label={p.country} className="nav-dropdown-link" onClick={closeMega} />
                 ))}
               </div>
@@ -213,7 +213,7 @@ export default function Header() {
           </div>
 
           <span className="mobile-menu-heading">Tuition abroad</span>
-          {COUNTRY_PAGES.map((p) => (
+          {COUNTRY_PAGES.filter((p) => !p.navLabel).map((p) => (
             <NavLink key={p.slug} href={`/${p.slug}`} label={p.country} onClick={closeMobile} />
           ))}
 

@@ -5,6 +5,38 @@
 // actually teaches — keep them in line with src/data/faqs.js.
 
 export const TUITION_PAGE_FAQS = {
+  'hindi-online-tuition': [
+    {
+      q: 'Are the Hindi classes live?',
+      a: 'Yes. Every class is live and 1-on-1, one teacher with one child.',
+    },
+    {
+      q: 'Do you teach Hindi to children living outside India?',
+      a: 'Yes. Class timings are set around your time zone, and there are separate pages for Hindi classes in the USA, UAE, UK and Singapore.',
+    },
+    {
+      q: 'What are the fees for online Hindi classes for kids from India?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, and for families abroad from ₹4,000 to ₹10,000. The first 30-minute demo is free, and we share the exact fee on WhatsApp after it.',
+    },
+  ],
+  'online-tuition-nri-kids': [
+    {
+      q: 'Can NRI kids take online tuition with Indian tutors?',
+      a: 'Yes. Classes are live and 1-on-1 with tutors in Bengaluru, so timings are set around your time zone.',
+    },
+    {
+      q: 'Do you teach the CBSE syllabus to children living in the USA?',
+      a: 'Yes. We teach CBSE and ICSE for Classes 1 to 10, from the textbook for your child’s class.',
+    },
+    {
+      q: 'Can my child learn Hindi or Kannada online from abroad?',
+      a: 'Yes. Both are taught 1-on-1 from beginner level, starting with the alphabet.',
+    },
+    {
+      q: 'How do fees work for families abroad?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000. The first 30-minute demo is free, and we share the exact fee on WhatsApp after it.',
+    },
+  ],
   'cbse-online-tuition': [
     {
       q: 'Do you follow the NCERT textbook my child uses at school?',
@@ -73,7 +105,11 @@ export const TUITION_PAGE_FAQS = {
   ],
   'kannada-online-tuition': [
     {
-      q: 'My child does not speak Kannada at home. Can they still learn it?',
+      q: 'Are these live Kannada classes or recorded videos?',
+      a: 'Every class is live and 1-on-1 with a teacher. There are no recorded videos and no batches.',
+    },
+    {
+      q: 'Can my child learn Kannada online if we do not speak it at home?',
       a: 'Yes. Plenty of children learn Kannada at school without speaking it at home. We start from the Varnamale (alphabet), explain in English where needed, and build reading and writing step by step so the child can keep up with the school Kannada textbook.',
     },
     {
@@ -91,6 +127,14 @@ export const TUITION_PAGE_FAQS = {
     {
       q: 'Can I try a Kannada class before deciding?',
       a: 'Yes. The first class is a free 30-minute demo with a native Kannada-speaking tutor. There is no payment and no commitment.',
+    },
+    {
+      q: 'Do you follow the school Kannada textbook?',
+      a: 'Yes. Lessons follow your child’s own school Kannada textbook and the school’s exam pattern, for Karnataka State Board, CBSE and ICSE.',
+    },
+    {
+      q: 'What are the fees for online Kannada classes for kids?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, and for families abroad from ₹4,000 to ₹10,000. The first 30-minute demo is free, and we share the exact fee on WhatsApp after it.',
     },
   ],
   // Each answer states the fact in its first sentence or two, so it still
@@ -127,6 +171,18 @@ export const TUITION_PAGE_FAQS = {
     {
       q: 'Can I try a Math class before deciding?',
       a: 'Yes. The first class is a free 30-minute demo with the tutor who would teach your child. There is no payment and no commitment.',
+    },
+    {
+      q: 'Which is the best online maths tuition for kids in India?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who needs concepts explained slowly usually does better with one-to-one maths tuition, which is how every Viha Kids class is taught.',
+    },
+    {
+      q: 'Do you teach maths for both CBSE and ICSE?',
+      a: 'Yes, and State Board too, for Classes 1 to 10.',
+    },
+    {
+      q: 'What are the fees for online maths classes?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, and for families abroad from ₹4,000 to ₹10,000. The first 30-minute demo is free, and we share the exact fee on WhatsApp after it.',
     },
   ],
   'online-tuition-bengaluru': [

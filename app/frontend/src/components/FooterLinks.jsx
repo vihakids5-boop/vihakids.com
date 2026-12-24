@@ -12,7 +12,7 @@ const GROUPS = [
   { heading: 'Tuition by class', pages: CLASS_PAGES.map((p) => ({ slug: p.slug, label: `Class ${p.grade}` })) },
   { heading: 'Tuition by subject', pages: SUBJECT_PAGES.map((p) => ({ slug: p.slug, label: p.subject })) },
   { heading: 'Tuition by city', pages: CITY_PAGES.map((p) => ({ slug: p.slug, label: p.city })) },
-  { heading: 'Indian families abroad', pages: COUNTRY_PAGES.map((p) => ({ slug: p.slug, label: p.country })) },
+  { heading: 'Indian families abroad', pages: COUNTRY_PAGES.map((p) => ({ slug: p.slug, label: p.navLabel || p.country })) },
   { heading: 'Homeschooling', pages: HOMESCHOOL_PAGES.map((p) => ({ slug: p.slug, label: p.navLabel })) },
 ];
 

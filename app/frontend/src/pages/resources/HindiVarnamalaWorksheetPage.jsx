@@ -77,7 +77,7 @@ export default function HindiVarnamalaWorksheetPage() {
         <p>
           Once the letters are settled, the next step is reading short words and sentences with the right
           <span lang="hi"> मात्रा</span>. For patient, one-on-one help that follows your child&rsquo;s own school textbook, see{' '}
-          <Link to="/hindi-online-tuition">online Hindi tuition for Classes 1–10</Link>.
+          <Link to="/hindi-online-tuition">online Hindi classes for kids</Link>.
         </p>
         <Link className="btn btn-primary" to="/register">Book a free demo class</Link>
       </div>
