@@ -32,13 +32,14 @@ export default function HeroV3() {
     <section className="v3-hero">
       <div className="v3-hero-inner">
         <div className="v3-hero-copy">
-          <p className="v3-eyebrow">Live 1-on-1 · Classes 1–10 · CBSE, ICSE &amp; State Board</p>
+          {/* The search phrase is the page's H1; the big headline below is the visual headline. */}
+          <h1 className="v3-eyebrow">1-on-1 Online Tuition for Classes 1 to 10 – CBSE, ICSE and State Board</h1>
           <ul className="v3-subjects" aria-label="Subjects we teach">
             {SUBJECTS_TAUGHT.map((sub) => <li key={sub}>{sub}</li>)}
           </ul>
-          <h1 className="v3-h1">
+          <p className="v3-h1">
             Fix the gap now, <em>not the night before exams.</em>
-          </h1>
+          </p>
           <p className="v3-lead">
             One tutor, one child, on the textbook your child carries to school. Start with a real
             30-minute class — free, and you decide only after you have watched it.
