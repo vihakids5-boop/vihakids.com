@@ -2158,3 +2158,8 @@ header .nav-dropdown{ position: static; }
   .footer-links-group ul{ flex-direction: row; flex-wrap: wrap; gap: 6px 14px; }
   .footer-links-group a{ font-size: 0.95rem; line-height: 1.9; }
 }
+
+/* Parent review quotes on landing pages */
+.parent-quote{ margin: 0 0 14px; padding: 14px 18px; border-left: 3px solid var(--green, #2f7d5b); background: rgba(47,125,91,0.06); border-radius: 0 10px 10px 0; }
+.parent-quote p{ margin: 0 0 6px; }
+.parent-quote .parent-quote-name{ margin: 0; font-size: 0.9rem; color: var(--ink-soft); }

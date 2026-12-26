@@ -19,6 +19,14 @@ const FEES_ANSWER =
 export const CITY_PAGE_FAQS = {
   'online-tuition-bengaluru': [
     {
+      q: 'Which is the best 1-on-1 online tuition for kids in Bangalore?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids is based in Bengaluru and teaches every class 1-on-1, from your child’s own Karnataka State Board, CBSE or ICSE textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Bengaluru?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
+    {
       q: 'Do you teach the Karnataka SSLC syllabus, or only CBSE and ICSE?',
       a: 'We teach all three. Karnataka SSLC is the board our tutors work with most, since we are based in Bengaluru, and we follow the KSEAB textbook your child’s school uses, chapter by chapter, in the school’s order.',
     },

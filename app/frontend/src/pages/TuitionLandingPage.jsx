@@ -52,7 +52,7 @@ const RELATED_BLOG_POSTS = {
   'morning-online-tuition-homeschool': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }, { to: '/worksheets', label: 'Free printable worksheets for Classes 1–10' }],
   'gcse-online-tuition': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }],
   'cambridge-online-tuition': [{ to: '/blog-nios-vs-igcse-homeschool-india.html', label: 'NIOS vs IGCSE for Homeschooled Students in India' }],
-  'online-tuition-bengaluru': [{ to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }],
+  'online-tuition-bengaluru': [{ to: '/kannada-online-tuition', label: 'Online Kannada classes for kids' }, { to: '/state-board-online-tuition', label: 'Karnataka State Board online tuition' }, { to: '/blog-kannada-reading-tips.html', label: '5 Simple Ways to Help Your Child Read Kannada Confidently at Home' }],
 };
 
 function RelatedLinks({ label, items, currentSlug }) {
@@ -89,7 +89,7 @@ const PAGE_PHONE_CODE = {
 };
 
 export default function TuitionLandingPage({ data }) {
-  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare, sections, highlightsHeading } = data;
+  const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare, sections, highlightsHeading, quotes } = data;
 
   useDocumentHead({ title: metaTitle, description: metaDescription });
   const relatedBlogPosts = RELATED_BLOG_POSTS[slug];
@@ -181,6 +181,19 @@ export default function TuitionLandingPage({ data }) {
                   </div>
                 ))}
               </dl>
+            </>
+          )}
+
+          {/* Optional parent reviews, quoted as written on Google. */}
+          {quotes && (
+            <>
+              <h2>{quotes.heading}</h2>
+              {quotes.items.map((r) => (
+                <blockquote className="parent-quote" key={r.quote.slice(0, 24)}>
+                  <p>“{r.quote}”</p>
+                  <p className="parent-quote-name">{r.name}, Google review</p>
+                </blockquote>
+              ))}
             </>
           )}
 
