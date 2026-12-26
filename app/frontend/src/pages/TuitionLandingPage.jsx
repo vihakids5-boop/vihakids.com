@@ -93,9 +93,9 @@ export default function TuitionLandingPage({ data }) {
 
   useDocumentHead({ title: metaTitle, description: metaDescription });
   const relatedBlogPosts = RELATED_BLOG_POSTS[slug];
-  // City pages keep their questions in their own file; the board and subject
-  // pages use tuitionPageFaqs.js. A slug never appears in both.
-  const faqs = TUITION_PAGE_FAQS[slug] || CITY_PAGE_FAQS[slug];
+  // City pages keep their questions in cityPageFaqs.js; the board and subject
+  // pages use tuitionPageFaqs.js. Bengaluru has questions in both, so join them.
+  const faqs = [...(CITY_PAGE_FAQS[slug] || []), ...(TUITION_PAGE_FAQS[slug] || [])];
   const local = CITY_PAGE_DETAILS[slug];
 
   return (
