@@ -467,6 +467,14 @@ export const CITY_PAGE_FAQS = {
 
   'online-tuition-uae': [
     {
+      q: 'Which is the best 1-on-1 online tuition for Indian kids in the UAE?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches Indian children in the UAE online, 1-on-1, with tutors in Bengaluru who follow CBSE, ICSE and State Board textbooks, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in the UAE?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
+    {
       q: 'What time would classes be in Dubai or Abu Dhabi?',
       a: 'India is 1 hour 30 minutes ahead, so almost any after-school hour works: a 6pm class in the UAE is 7.30pm in India. Morning slots before school are equally easy, and weekend timings are flexible.',
     },
@@ -478,9 +486,17 @@ export const CITY_PAGE_FAQS = {
       q: 'Can our child keep up Hindi or Kannada while living abroad?',
       a: 'Yes, and it is a common reason UAE families come to us. We teach both as school subjects and as reading and writing practice for children who speak the language at home but have never learnt to write it.',
     },
+    {
+      q: 'Do you teach in Dubai, Abu Dhabi, Sharjah and other parts of the UAE?',
+      a: 'Yes. Every class is live and online, so children join from anywhere in the UAE, including Dubai, Abu Dhabi and Sharjah. Class times are fixed around your local time.',
+    },
   ],
 
   'online-tuition-singapore': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for Indian kids in Singapore?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches Indian children in Singapore online, 1-on-1, with tutors in Bengaluru who follow CBSE, ICSE and State Board textbooks, starting with a free 30-minute demo.',
+    },
     {
       q: 'What time would classes be in Singapore?',
       a: 'Singapore is 2 hours 30 minutes ahead of India, so a 5.30pm class there is 3pm in India — a comfortable slot on both sides, which is why Singapore timings rarely need rescheduling.',
@@ -490,9 +506,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. We teach from your child’s own school material rather than an Indian textbook. Mathematics and Science are where we help most in that case, alongside Hindi or Kannada as a home language.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Tampines, Punggol, Jurong and other parts of Singapore?',
+      a: 'Yes. Every class is live and online, so children join from anywhere in Singapore, including Tampines, Punggol and Jurong. Class times are fixed around your local time.',
+    },
   ],
 
   'online-tuition-uk': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for Indian kids in the UK?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches Indian children in the UK online, 1-on-1, with tutors in Bengaluru who follow CBSE, ICSE and State Board textbooks, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in the UK?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families abroad the monthly fee ranges from ₹4,000 to ₹10,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'What time would classes be in the UK?',
       a: 'India is 4 hours 30 minutes ahead in British Summer Time and 5 hours 30 minutes ahead in winter. Most UK families settle on a late-afternoon UK slot or a weekend morning, both of which land in a normal Indian evening.',
@@ -505,9 +533,17 @@ export const CITY_PAGE_FAQS = {
       q: 'Can our child learn Hindi or Kannada as a heritage language?',
       a: 'Yes. This is a frequent request from UK families — reading and writing a language the child hears at home but has never studied formally. We start from the alphabet if that is where they are.',
     },
+    {
+      q: 'Do you teach in London, Birmingham, Leicester and other parts of the UK?',
+      a: 'Yes. Every class is live and online, so children join from anywhere in the UK, including London, Birmingham and Leicester. Class times are fixed around your local time.',
+    },
   ],
 
   'online-tuition-usa': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for Indian kids in the USA?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches Indian children in the USA online, 1-on-1, with tutors in Bengaluru who follow CBSE, ICSE and State Board textbooks, starting with a free 30-minute demo.',
+    },
     {
       q: 'How do the timings work with the time difference?',
       a: 'India is roughly 9 hours 30 minutes ahead of US Eastern time and 12 hours 30 minutes ahead of Pacific, shifting an hour with daylight saving. Two patterns work: early morning before school US time, which is a normal Indian evening, or weekend mornings.',
@@ -517,5 +553,9 @@ export const CITY_PAGE_FAQS = {
       a: 'We teach from your child’s own class material rather than an Indian textbook, and we are honest about the fit: Mathematics and Science support one-on-one is where we help most, plus Hindi or Kannada for children growing up away from the language.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in New Jersey, California, Texas and other parts of the USA?',
+      a: 'Yes. Every class is live and online, so children join from anywhere in the USA, including New Jersey, California and Texas. Class times are fixed around your local time.',
+    },
   ],
 };
