@@ -1166,6 +1166,15 @@ export const CITY_PAGES = [
         { name: 'Anjana Rajesh', quote: "Exceptional place for Kannada learning — I strongly recommend everyone who's interested." },
       ],
     },
+    sections: [
+      { heading: 'Areas of Bengaluru we teach in', paragraphs: [
+        'Classes are online, so a child can join from any part of Bengaluru with no travel. We are based on Begur–Koppa Road in South Bengaluru.',
+        'South Bengaluru: Begur, Electronic City, Bommanahalli, HSR Layout, BTM Layout, Koramangala, Jayanagar, JP Nagar, Banashankari, Basavanagudi, Bannerghatta Road, Hulimavu, Arekere, Kanakapura Road, Uttarahalli and Kengeri.',
+        'East Bengaluru: Whitefield, Marathahalli, Bellandur, Sarjapur Road, Varthur, Brookefield, Mahadevapura, KR Puram, Indiranagar, Domlur, CV Raman Nagar, Banaswadi and Ramamurthy Nagar.',
+        'North Bengaluru: Hebbal, Yelahanka, Jakkur, Thanisandra, Hennur, Kalyan Nagar, HBR Layout, RT Nagar, Sahakara Nagar, Vidyaranyapura and Devanahalli.',
+        'West and Central Bengaluru: Rajajinagar, Malleshwaram, Vijayanagar, Basaveshwaranagar, Nagarbhavi, Yeshwanthpur, Peenya, RR Nagar, Shivajinagar, Frazer Town and Richmond Town.',
+      ] },
+    ],
   },
   {
     slug: 'online-tuition-mumbai',

@@ -35,6 +35,10 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes, and it is one of our most common requests in Bengaluru. Many children speak Kannada at home yet cannot read or write it for marks. We teach Kannada reading and writing from your child’s school textbook, starting at whatever level they are actually at.',
     },
     { q: 'Are your tutors in Bengaluru, and do they come home?', a: TUTORS_ANSWER('Bengaluru') },
+    {
+      q: 'Do you teach in Whitefield, Electronic City, HSR Layout and other parts of Bengaluru?',
+      a: 'Yes. Every class is live and online, so children join from any area of Bengaluru, including Whitefield, Electronic City, HSR Layout, Koramangala, Jayanagar, Hebbal, Yelahanka and Rajajinagar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-mumbai': [
