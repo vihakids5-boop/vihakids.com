@@ -155,6 +155,14 @@ export const CITY_PAGE_FAQS = {
 
   'online-tuition-kolkata': [
     {
+      q: 'Which is the best 1-on-1 online tuition for kids in Kolkata?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Kolkata online, 1-on-1, from the child’s own CBSE, ICSE and West Bengal Board (Madhyamik) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Kolkata?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
+    {
       q: 'Do you prepare children for the Madhyamik exam?',
       a: 'Yes. For WBBSE children we teach from the school textbook and, in Classes 9 and 10, add practice in the answer formats the Madhyamik paper expects — full working shown, answers structured for the marks available.',
     },
@@ -163,9 +171,21 @@ export const CITY_PAGE_FAQS = {
       a: 'No. Our subjects are English, Hindi, Mathematics, Science and Kannada. Bengali, taught as a language subject across the state, needs a local tutor.',
     },
     { q: 'Are your tutors in Kolkata, and do they come home?', a: TUTORS_ANSWER('Kolkata') },
+    {
+      q: 'Do you teach in Ballygunge, Gariahat, Jadavpur and other parts of Kolkata?',
+      a: 'Yes. Every class is live and online, so children join from any area of Kolkata, including Ballygunge, Gariahat and Jadavpur. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-ahmedabad': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Ahmedabad?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Ahmedabad online, 1-on-1, from the child’s own CBSE, ICSE and Gujarat State Board (GSEB) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Ahmedabad?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you teach Gujarati?',
       a: 'No. Gujarati is a school language subject across the state, including in many CBSE schools, and it is outside our five subjects — English, Hindi, Mathematics, Science and Kannada.',
@@ -175,9 +195,17 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes, and we do it often. Each child gets their own one-on-one class taught from their own textbook, so the syllabuses never get mixed up. Families taking two or more subjects or children usually ask us about fees together — we share those on WhatsApp after the demo.',
     },
     { q: 'What are the usual class timings?', a: 'Early morning, after school, evenings and weekends. The slot is fixed with you on WhatsApp after the free demo class and stays yours week to week.' },
+    {
+      q: 'Do you teach in Satellite, Bodakdev, Vastrapur and other parts of Ahmedabad?',
+      a: 'Yes. Every class is live and online, so children join from any area of Ahmedabad, including Satellite, Bodakdev and Vastrapur. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-jaipur': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Jaipur?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Jaipur online, 1-on-1, from the child’s own CBSE, ICSE and Rajasthan Board (RBSE) textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'My child studies in Hindi medium and is weak in English. Where do you start?',
       a: 'With the school English textbook, not a spoken-English course. Reading the chapter aloud, understanding it, then writing answers — so the marks and the confidence improve together. This is the most common request we get from Jaipur families.',
@@ -187,9 +215,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. We teach from your child’s own RBSE textbook and follow the school’s chapter order; we teach CBSE children in Jaipur the same way, from their NCERT books.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Malviya Nagar, Mansarovar, Vaishali Nagar and other parts of Jaipur?',
+      a: 'Yes. Every class is live and online, so children join from any area of Jaipur, including Malviya Nagar, Mansarovar and Vaishali Nagar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-lucknow': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Lucknow?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Lucknow online, 1-on-1, from the child’s own CBSE, ICSE and UP Board textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Lucknow?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you prepare children for the UP Board High School exam?',
       a: 'Yes. For UPMSP children we teach from the school textbook and, in Classes 9 and 10, practise writing answers the way the High School paper rewards — complete steps in Mathematics, properly structured answers in Science and the languages.',
@@ -199,9 +239,17 @@ export const CITY_PAGE_FAQS = {
       a: 'No. Sanskrit is common as an additional language in Lucknow schools, but our subjects are English, Hindi, Mathematics, Science and Kannada.',
     },
     { q: 'Are your tutors in Lucknow, and do they come home?', a: TUTORS_ANSWER('Lucknow') },
+    {
+      q: 'Do you teach in Gomti Nagar, Indira Nagar, Aliganj and other parts of Lucknow?',
+      a: 'Yes. Every class is live and online, so children join from any area of Lucknow, including Gomti Nagar, Indira Nagar and Aliganj. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-surat': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Surat?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Surat online, 1-on-1, from the child’s own CBSE, ICSE and Gujarat State Board (GSEB) textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'Can classes work around a family business schedule?',
       a: 'Yes — that is the usual reason Surat families choose online over a centre. Early morning, late evening and weekend slots are all available, and because there is no travel, a busy evening at the shop does not cost the whole class.',
@@ -211,9 +259,21 @@ export const CITY_PAGE_FAQS = {
       a: 'No. Gujarati is a school language subject here and sits outside our five subjects — English, Hindi, Mathematics, Science and Kannada.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Adajan, Vesu, Piplod and other parts of Surat?',
+      a: 'Yes. Every class is live and online, so children join from any area of Surat, including Adajan, Vesu and Piplod. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-nagpur': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Nagpur?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Nagpur online, 1-on-1, from the child’s own CBSE, ICSE and Maharashtra State Board (SSC) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Nagpur?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'There are few specialist tutors near us. Does online actually work for Classes 9 and 10?',
       a: 'It is where online helps most: the tutor is chosen for how well they teach Class 9 and 10 Mathematics or Science, not for living within driving distance. Classes are live and one-on-one, with the tutor working through your child’s own textbook on screen.',
@@ -223,9 +283,17 @@ export const CITY_PAGE_FAQS = {
       a: 'No. Marathi is a compulsory school language subject in Maharashtra and is outside our five subjects — English, Hindi, Mathematics, Science and Kannada.',
     },
     { q: 'Are your tutors in Nagpur, and do they come home?', a: TUTORS_ANSWER('Nagpur') },
+    {
+      q: 'Do you teach in Dharampeth, Civil Lines, Ramdaspeth and other parts of Nagpur?',
+      a: 'Yes. Every class is live and online, so children join from any area of Nagpur, including Dharampeth, Civil Lines and Ramdaspeth. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-indore': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Indore?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Indore online, 1-on-1, from the child’s own CBSE, ICSE and MP Board textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'Is this coaching for competitive exams?',
       a: 'No. We teach the school syllabus — the MP Board or NCERT textbook your child actually studies from, one-on-one. Indore has plenty of competitive-exam coaching; our job is making sure the school material underneath it is genuinely understood first.',
@@ -235,9 +303,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes, and CBSE too. The tutor teaches from the textbook your child’s school uses and follows the school’s chapter order rather than a plan of our own.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Vijay Nagar, Palasia, Scheme 54 and other parts of Indore?',
+      a: 'Yes. Every class is live and online, so children join from any area of Indore, including Vijay Nagar, Palasia and Scheme 54. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-visakhapatnam': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Visakhapatnam?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Visakhapatnam online, 1-on-1, from the child’s own CBSE, ICSE and Andhra Pradesh State Board (SSC) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Visakhapatnam?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you teach Telugu?',
       a: 'No. Telugu is a compulsory language subject in Andhra Pradesh schools, and our five subjects are English, Hindi, Mathematics, Science and Kannada.',
@@ -247,9 +327,17 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. For many Vizag children Hindi begins only in a CBSE school, and starting mid-syllabus is what makes it feel impossible. We begin at your child’s actual level — reading and basic writing first — and catch up to the class from there.',
     },
     { q: 'Are your tutors in Visakhapatnam, and do they come home?', a: TUTORS_ANSWER('Visakhapatnam') },
+    {
+      q: 'Do you teach in MVP Colony, Seethammadhara, Dwaraka Nagar and other parts of Visakhapatnam?',
+      a: 'Yes. Every class is live and online, so children join from any area of Visakhapatnam, including MVP Colony, Seethammadhara and Dwaraka Nagar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-patna': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Patna?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Patna online, 1-on-1, from the child’s own CBSE, ICSE and Bihar Board (BSEB) textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'How is this different from the batch tuition everyone here uses?',
       a: 'Every class is one-on-one. In a batch of twenty or thirty, a child who is quietly lost stays lost, because the class has to move at the room’s pace. With one child on the call, the tutor cannot move on until yours has understood.',
@@ -259,9 +347,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. We teach from the Bihar Board textbook your child uses, and in Classes 9 and 10 add practice in writing answers the way the Matric paper rewards, with full working shown.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Boring Road, Kankarbagh, Rajendra Nagar and other parts of Patna?',
+      a: 'Yes. Every class is live and online, so children join from any area of Patna, including Boring Road, Kankarbagh and Rajendra Nagar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-coimbatore': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Coimbatore?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Coimbatore online, 1-on-1, from the child’s own CBSE, ICSE and Tamil Nadu State Board (Samacheer Kalvi) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Coimbatore?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you follow the Samacheer Kalvi books?',
       a: 'Yes, for Mathematics, Science and English. The tutor teaches from your child’s own copy and follows the school’s chapter order, so the class reinforces the week’s lesson instead of running ahead of it.',
@@ -271,9 +371,17 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. Because Tamil Nadu schools follow a two-language pattern, Hindi usually starts only in a CBSE or ICSE school. We begin from reading and basic writing at whatever level your child is actually at.',
     },
     { q: 'Are your tutors in Coimbatore, and do they come home?', a: TUTORS_ANSWER('Coimbatore') },
+    {
+      q: 'Do you teach in RS Puram, Gandhipuram, Peelamedu and other parts of Coimbatore?',
+      a: 'Yes. Every class is live and online, so children join from any area of Coimbatore, including RS Puram, Gandhipuram and Peelamedu. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-mysuru': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Mysuru?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Mysuru online, 1-on-1, from the child’s own Karnataka State Board (SSLC), CBSE and ICSE textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'Do you teach the Karnataka SSLC syllabus?',
       a: 'Yes — it is the board our tutors know best, since we are based in Bengaluru. We teach from your child’s KSEAB textbook and follow the school’s chapter order, and we teach CBSE and ICSE children in Mysuru the same way.',
@@ -283,9 +391,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. Kannada is one of the five subjects we teach, including for children in English-medium schools who speak it at home but struggle to read and write it for marks.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Kuvempunagar, Vijayanagar, Saraswathipuram and other parts of Mysuru?',
+      a: 'Yes. Every class is live and online, so children join from any area of Mysuru, including Kuvempunagar, Vijayanagar and Saraswathipuram. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-kochi': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Kochi?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Kochi online, 1-on-1, from the child’s own CBSE, ICSE and Kerala State Board textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Kochi?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you teach Malayalam?',
       a: 'No. Malayalam is a school language subject in Kerala and falls outside our five subjects — English, Hindi, Mathematics, Science and Kannada. Hindi, which Kerala schools do teach, is one of ours.',
@@ -295,9 +415,17 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. For SSLC children we teach from the Kerala textbook and follow the school’s order; for CBSE children, the NCERT book. The demo class is where we check which one your child is actually working from and where the gaps are.',
     },
     { q: 'Are your tutors in Kochi, and do they come home?', a: TUTORS_ANSWER('Kochi') },
+    {
+      q: 'Do you teach in Kakkanad, Edappally, Kaloor and other parts of Kochi?',
+      a: 'Yes. Every class is live and online, so children join from any area of Kochi, including Kakkanad, Edappally and Kaloor. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-bhubaneswar': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Bhubaneswar?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Bhubaneswar online, 1-on-1, from the child’s own CBSE, ICSE and Odisha Board textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'Do you teach Odia?',
       a: 'No. Odia is a school language subject across Odisha, and our subjects are English, Hindi, Mathematics, Science and Kannada.',
@@ -307,9 +435,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Most families take one subject per class slot, with the same tutor where they teach both. If your child needs Mathematics and Science, we usually set two weekly slots rather than splitting one class between subjects — half an hour each ends up helping neither.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Patia, Chandrasekharpur, Saheed Nagar and other parts of Bhubaneswar?',
+      a: 'Yes. Every class is live and online, so children join from any area of Bhubaneswar, including Patia, Chandrasekharpur and Saheed Nagar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-chandigarh': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Chandigarh?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Chandigarh online, 1-on-1, from the child’s own CBSE and ICSE textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Chandigarh?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'We move every few years with a posting. Can classes continue?',
       a: 'Yes — that is one of the real advantages of online. The same tutor continues wherever you are posted, and when the school changes we start by finding out exactly where the new school’s syllabus sits against the old one.',
@@ -319,6 +459,10 @@ export const CITY_PAGE_FAQS = {
       a: 'No. Punjabi is taught as a language subject in Chandigarh schools, and our five subjects are English, Hindi, Mathematics, Science and Kannada.',
     },
     { q: 'Are your tutors in Chandigarh, and do they come home?', a: TUTORS_ANSWER('Chandigarh') },
+    {
+      q: 'Do you teach in Mohali, Panchkula, Zirakpur and other parts of Chandigarh?',
+      a: 'Yes. Every class is live and online, so children join from any area of Chandigarh, including Mohali, Panchkula and Zirakpur. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-uae': [
