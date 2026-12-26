@@ -43,6 +43,10 @@ export const CITY_PAGE_FAQS = {
 
   'online-tuition-mumbai': [
     {
+      q: 'Which is the best 1-on-1 online tuition for kids in Mumbai?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Mumbai online, 1-on-1, from the child’s own CBSE, ICSE and Maharashtra State Board (SSC) textbook, starting with a free 30-minute demo.',
+    },
+    {
       q: 'Do you teach Marathi?',
       a: 'No. Marathi is a compulsory school language subject across Maharashtra, but we teach only English, Hindi, Mathematics, Science and Kannada — for Marathi you want a local tutor. Telling you that now is better than discovering it in the demo class.',
     },
@@ -51,9 +55,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Yes. We teach from the exact textbook your child’s school uses, so SSC, CBSE and ICSE are all fine. For ICSE children in Mumbai we put extra weight on the English papers, which carry more marks in that board than in the others.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Bandra, Andheri, Powai and other parts of Mumbai?',
+      a: 'Yes. Every class is live and online, so children join from any area of Mumbai, including Bandra, Andheri, Powai, Thane and Navi Mumbai. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-delhi': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Delhi NCR?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Delhi NCR online, 1-on-1, from the child’s own CBSE and ICSE textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Delhi NCR?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'My child speaks Hindi fluently but loses marks in the Hindi paper. Is that something you fix?',
       a: 'Yes, and it is the most common Hindi request we get from Delhi, Gurgaon and Noida. Speaking fluently and writing for marks are different skills — grammar, comprehension, formal letters and answer structure. We work through those in the school textbook rather than as conversation practice.',
@@ -63,9 +79,21 @@ export const CITY_PAGE_FAQS = {
       a: 'No. We teach English, Hindi, Mathematics, Science and Kannada only. Many NCR schools do add Sanskrit as a third language, and for that you will need a separate tutor.',
     },
     { q: 'Are your tutors in Delhi NCR, and do they come home?', a: TUTORS_ANSWER('Delhi NCR') },
+    {
+      q: 'Do you teach in Dwarka, Rohini, Saket and other parts of Delhi NCR?',
+      a: 'Yes. Every class is live and online, so children join from any area of Delhi NCR, including Dwarka, Rohini, Saket, Gurgaon and Noida. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-hyderabad': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Hyderabad?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Hyderabad online, 1-on-1, from the child’s own CBSE, ICSE and Telangana State Board (SSC) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Hyderabad?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'Do you teach Telugu?',
       a: 'No. Telugu is a compulsory language subject in Telangana schools, but our five subjects are English, Hindi, Mathematics, Science and Kannada. For Telugu you want a local tutor.',
@@ -75,9 +103,21 @@ export const CITY_PAGE_FAQS = {
       a: 'Usually Mathematics and Science rather than the languages — the NCERT books assume ground the previous syllabus may have covered later or lightly. The demo class is largely about finding exactly where that gap starts, so the first weeks fix the right thing.',
     },
     { q: 'What are the usual class timings?', a: 'Early morning, after school, evenings and weekends. After the demo we fix a regular weekly slot with you on WhatsApp, and that slot stays yours.' },
+    {
+      q: 'Do you teach in Gachibowli, Kondapur, Kukatpally and other parts of Hyderabad?',
+      a: 'Yes. Every class is live and online, so children join from any area of Hyderabad, including Gachibowli, Kondapur, Kukatpally, Banjara Hills and Secunderabad. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-chennai': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Chennai?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Chennai online, 1-on-1, from the child’s own CBSE, ICSE and Tamil Nadu State Board (Samacheer Kalvi) textbook, starting with a free 30-minute demo.',
+    },
+    {
+      q: 'What are the fees for online tuition in Chennai?',
+      a: 'Fees are monthly, for 8 or more classes a month, with no registration fee. For families in India the monthly fee ranges from ₹1,800 to ₹5,000, depending on your child’s class and subjects. We share the exact fee on WhatsApp after the free demo.',
+    },
     {
       q: 'My child had no Hindi in a state school and now needs it in CBSE. Can you start from the beginning?',
       a: 'Yes. Tamil Nadu’s two-language pattern means many children meet Hindi for the first time when they move to a CBSE or ICSE school. We start from the alphabet and basic reading if that is where your child is, not from the chapter the class happens to be on.',
@@ -87,9 +127,17 @@ export const CITY_PAGE_FAQS = {
       a: 'We follow the Samacheer Kalvi textbooks for Mathematics, Science and English, so state board children are well covered. Tamil itself we do not teach — our subjects are English, Hindi, Mathematics, Science and Kannada.',
     },
     { q: 'Are your tutors in Chennai, and do they come home?', a: TUTORS_ANSWER('Chennai') },
+    {
+      q: 'Do you teach in Adyar, Velachery, Anna Nagar and other parts of Chennai?',
+      a: 'Yes. Every class is live and online, so children join from any area of Chennai, including Adyar, Velachery, Anna Nagar, T. Nagar and Sholinganallur. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-pune': [
+    {
+      q: 'Which is the best 1-on-1 online tuition for kids in Pune?',
+      a: 'The best fit depends on how your child learns. Large platforms suit self-motivated children. A child who hesitates to ask questions in a batch usually does better one-to-one. Viha Kids teaches children in Pune online, 1-on-1, from the child’s own CBSE, ICSE and Maharashtra State Board (SSC) textbook, starting with a free 30-minute demo.',
+    },
     {
       q: 'Do you teach Marathi?',
       a: 'No — Marathi is a compulsory school language subject in Maharashtra, and it is outside our five subjects (English, Hindi, Mathematics, Science, Kannada). A local Marathi tutor is the right answer there.',
@@ -99,6 +147,10 @@ export const CITY_PAGE_FAQS = {
       a: 'Mathematics and Science from about Class 6 onward, where both the SSC and CBSE syllabuses pick up pace, plus Hindi and English writing practice. We teach Classes 1 to 10.',
     },
     { q: 'What do classes cost?', a: FEES_ANSWER },
+    {
+      q: 'Do you teach in Kothrud, Baner, Wakad and other parts of Pune?',
+      a: 'Yes. Every class is live and online, so children join from any area of Pune, including Kothrud, Baner, Wakad, Viman Nagar and Hadapsar. No one has to travel across the city.',
+    },
   ],
 
   'online-tuition-kolkata': [
