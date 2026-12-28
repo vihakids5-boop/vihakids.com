@@ -8,7 +8,7 @@ export default function MinimalPageLayout({ backTo, backLabel, children }) {
       <header>
         <nav className="wrap" aria-label="Primary">
           <Link to="/" className="brand">
-            <span className="brand-word"><span className="v-accent">V</span>ihakids</span>
+            <span className="brand-word"><span className="v-accent">V</span>iha Kids</span>
             <span className="brand-tagline">Online Tuitions</span>
           </Link>
           <Link to={backTo} className="back-link">&larr; {backLabel}</Link>
