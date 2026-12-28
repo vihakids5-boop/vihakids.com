@@ -15,7 +15,7 @@ export const STATIC_ROUTE_HEADS = {
     description: 'Join Viha Kids as an online tutor: flexible work-from-home hours teaching live 1-on-1 classes in English, Hindi, Math, Science or Kannada, Classes 1–10.',
   },
   '/fees': {
-    title: 'Fees | Simple Monthly Fee, No Commitment | Viha Kids',
+    title: 'Simple Monthly Fee, No Commitment | Viha Kids',
     description: 'Viha Kids fees: ₹1,800 to ₹5,000 a month in India, ₹4,000 to ₹10,000 a month abroad, for 8 or more 1-on-1 classes. No registration fee. Free demo first.',
   },
   '/faq': {
