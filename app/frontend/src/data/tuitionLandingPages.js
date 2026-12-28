@@ -448,10 +448,10 @@ export const SUBJECT_PAGES = [
     slug: 'kannada-online-tuition',
     category: 'subject',
     subject: 'Kannada',
-    metaTitle: 'Online Kannada Classes for Kids | Live 1-on-1 | Viha Kids',
-    metaDescription: 'Live online Kannada classes for kids in Classes 1 to 10. School Kannada for CBSE, ICSE and State Board, plus reading, writing and speaking. Free demo.',
+    metaTitle: 'Kannada Tuition Online for Kids | Live 1-on-1 | Viha Kids',
+    metaDescription: 'Kannada tuition online for kids in Classes 1 to 10. Live 1-on-1 classes for CBSE, ICSE and State Board, plus reading, writing and speaking. Free demo.',
     eyebrow: 'Kannada · Classes 1–10',
-    h1: 'Online Kannada Classes for Kids – Live 1-on-1 with Bengaluru Teachers',
+    h1: 'Kannada Tuition Online for Kids – Live 1-on-1 Classes with Bengaluru Teachers',
     lead: 'Viha Kids runs live online Kannada classes for kids from Class 1 to Class 10. Whether your child studies Kannada as a second or third language in a CBSE, ICSE or State Board school in Bangalore, or is learning to read, write and speak Kannada from scratch, each class is 1-on-1 with a native Kannada-speaking teacher who follows your child’s school textbook.',
     paragraphs: [
       'Whether Kannada is your child\'s first language at school or a second language they\'re still building comfort with — including families where Kannada isn\'t spoken much at home — we start with the Varnamale — the alphabet — and steady reading and writing practice, taught by tutors who speak the language natively.',

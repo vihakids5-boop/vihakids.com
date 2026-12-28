@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import WorksheetParentCallout from '../../components/WorksheetParentCallout';
 import MinimalPageLayout from '../../components/MinimalPageLayout';
 import { TraceCard, useWorksheetPage, MoreWorksheets, TracingTips } from '../../components/WorksheetTraceCard';
 import { useDocumentHead } from '../../lib/useDocumentHead';
@@ -40,6 +41,8 @@ export default function EnglishAlphabetWorksheetPage() {
           🖨️ Print this worksheet
         </button>
       </div>
+
+      <WorksheetParentCallout subject="English" topic="reading and writing" tuitionTo="/english-online-tuition" source="english-alphabet" />
 
       <div className="worksheet-english">
         {GROUPS.map((group) => (

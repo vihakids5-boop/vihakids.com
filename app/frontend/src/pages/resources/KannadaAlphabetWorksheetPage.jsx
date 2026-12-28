@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import WorksheetParentCallout from '../../components/WorksheetParentCallout';
 import { Link } from 'react-router-dom';
 import MinimalPageLayout from '../../components/MinimalPageLayout';
 import { MoreWorksheets, TracingTips } from '../../components/WorksheetTraceCard';
@@ -114,6 +115,8 @@ export default function KannadaAlphabetWorksheetPage() {
           🖨️ Print this worksheet
         </button>
       </div>
+
+      <WorksheetParentCallout subject="Kannada" topic="Kannada reading and writing" tuitionTo="/kannada-online-tuition" source="kannada-alphabet" />
 
       <section className="worksheet-section">
         <h2>Vowels — <span lang="kn">ಸ್ವರಗಳು</span></h2>

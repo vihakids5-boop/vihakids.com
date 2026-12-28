@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import WorksheetParentCallout from '../../components/WorksheetParentCallout';
 import { flushSync } from 'react-dom';
 import { Link } from 'react-router-dom';
 import MinimalPageLayout from '../../components/MinimalPageLayout';
@@ -307,6 +308,8 @@ export default function PracticeWorksheetPage({ slug }) {
             </button>
           </div>
         </div>
+
+        <WorksheetParentCallout subject={ws.subject} topic="this topic" tuitionTo={ws.tuition.to} source={slug} />
 
         {sections.map((s, i) => (
           <section

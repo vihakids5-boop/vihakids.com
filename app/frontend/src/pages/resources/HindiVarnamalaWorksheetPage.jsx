@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import WorksheetParentCallout from '../../components/WorksheetParentCallout';
 import MinimalPageLayout from '../../components/MinimalPageLayout';
 import { TraceCard, useWorksheetPage, MoreWorksheets, TracingTips } from '../../components/WorksheetTraceCard';
 import { useDocumentHead } from '../../lib/useDocumentHead';
@@ -42,6 +43,8 @@ export default function HindiVarnamalaWorksheetPage() {
           🖨️ Print this worksheet
         </button>
       </div>
+
+      <WorksheetParentCallout subject="Hindi" topic="Hindi reading and writing" tuitionTo="/hindi-online-tuition" source="hindi-alphabet" />
 
       <section className="worksheet-section">
         <h2>Vowels — <span lang="hi">स्वर</span></h2>

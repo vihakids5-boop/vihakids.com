@@ -2163,3 +2163,21 @@ header .nav-dropdown{ position: static; }
 .parent-quote{ margin: 0 0 14px; padding: 14px 18px; border-left: 3px solid var(--green, #2f7d5b); background: rgba(47,125,91,0.06); border-radius: 0 10px 10px 0; }
 .parent-quote p{ margin: 0 0 6px; }
 .parent-quote .parent-quote-name{ margin: 0; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* Parent callout near the top of the free worksheet pages. */
+.ws-parent-callout{
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 24px;
+  max-width: var(--content-w);
+  margin: 22px 0 6px;
+  padding: 18px 22px;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--lotus);
+  border-radius: var(--radius);
+}
+.ws-parent-text{ flex: 1 1 300px; }
+.ws-parent-title{ font-weight: 700; font-size: 1.08rem; color: var(--ink); margin: 0 0 4px; }
+.ws-parent-text p{ margin: 0; color: var(--ink-soft); }
+.ws-parent-actions{ display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+.ws-parent-link{ color: var(--oxide); font-weight: 700; font-size: 0.95rem; }
+@media print{ .ws-parent-callout{ display:none !important; } }
