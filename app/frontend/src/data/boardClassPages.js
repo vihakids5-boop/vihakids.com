@@ -58,7 +58,7 @@ const CBSE = {
     lead: 'Bigger numbers, fractions and word problems that need careful reading.',
     opening: 'In Class 4 the sums get longer and the questions are hidden inside words. Many children know the method but get stuck reading the problem. Our teachers work on both: the Maths, and the habit of reading a question twice.',
     covers: [
-      'Maths (Maths Mela): numbers to 10,000, multiplication and division, fractions, measuring length, weight and capacity, time, and word problems.',
+      'Maths (Maths Mela): four-digit numbers, multiplication and division, fractions, measuring length and perimeter, weight and capacity, time, and word problems.',
       'English (Santoor): tenses, comprehension, letter writing and paragraph writing.',
       'Hindi (Veena) and Kannada: grammar, unseen passages, question answers and composition.',
       'EVS (Our Wondrous World): maps and directions, living things, food, water and our surroundings.',
