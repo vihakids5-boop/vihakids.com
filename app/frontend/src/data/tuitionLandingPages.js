@@ -3,6 +3,8 @@
 // render all of them from one template, and App.jsx can generate routes
 // from these arrays instead of hand-writing one <Route> per page.
 
+import { BOARD_CLASS_PAGES } from './boardClassPages.js';
+
 export const BOARD_PAGES = [
   {
     slug: 'cbse-online-tuition',
@@ -2163,4 +2165,8 @@ export const HOMESCHOOL_PAGES = [
   },
 ];
 
-export const ALL_TUITION_PAGES = [...BOARD_PAGES, ...CLASS_PAGES, ...SUBJECT_PAGES, ...COUNTRY_PAGES, ...CITY_PAGES, ...HOMESCHOOL_PAGES];
+// One page per CBSE and ICSE class (/cbse-class-7-online-tuition, ...). Their
+// content lives in boardClassPages.js to keep this file from growing further.
+export { BOARD_CLASS_PAGES };
+
+export const ALL_TUITION_PAGES = [...BOARD_PAGES, ...CLASS_PAGES, ...BOARD_CLASS_PAGES, ...SUBJECT_PAGES, ...COUNTRY_PAGES, ...CITY_PAGES, ...HOMESCHOOL_PAGES];

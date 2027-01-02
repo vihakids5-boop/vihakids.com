@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import { useDocumentHead } from '../lib/useDocumentHead';
 import RegisterFormWizard from '../components/RegisterFormWizard';
-import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, COUNTRY_PAGES, CITY_PAGES, HOMESCHOOL_PAGES } from '../data/tuitionLandingPages';
+import { BOARD_PAGES, CLASS_PAGES, SUBJECT_PAGES, COUNTRY_PAGES, CITY_PAGES, HOMESCHOOL_PAGES, BOARD_CLASS_PAGES } from '../data/tuitionLandingPages';
+import { BOARD_CLASS_FAQS } from '../data/boardClassPages';
 import { TUITION_PAGE_FAQS, buildTuitionFaqJsonLd } from '../data/tuitionPageFaqs';
 import { CITY_PAGE_DETAILS } from '../data/cityPageDetails';
 import { CITY_PAGE_FAQS } from '../data/cityPageFaqs';
@@ -92,10 +93,19 @@ export default function TuitionLandingPage({ data }) {
   const { slug, metaTitle, metaDescription, eyebrow, h1, lead, paragraphs, highlights, showBoardBadges, snapshot, compare, sections, highlightsHeading, quotes } = data;
 
   useDocumentHead({ title: metaTitle, description: metaDescription });
-  const relatedBlogPosts = RELATED_BLOG_POSTS[slug];
+  // Board + class pages carry their own links (board page, class page, the
+  // class above and below, fees) in their data.
+  const relatedBlogPosts = RELATED_BLOG_POSTS[slug] || data.related;
+  // In-body links to the board + class pages: a board page lists its ten
+  // classes, a class page lists the boards for that class.
+  const boardClassLinks =
+    data.category === 'board' ? BOARD_CLASS_PAGES.filter((p) => p.board === data.board)
+    : data.category === 'class' ? BOARD_CLASS_PAGES.filter((p) => p.grade === data.grade)
+    : [];
+  const boardClassHeading = data.category === 'board' ? `${data.board} tuition by class` : `Class ${data.grade} tuition by board`;
   // City pages keep their questions in cityPageFaqs.js; the board and subject
   // pages use tuitionPageFaqs.js. Bengaluru has questions in both, so join them.
-  const faqs = [...(CITY_PAGE_FAQS[slug] || []), ...(TUITION_PAGE_FAQS[slug] || [])];
+  const faqs = [...(CITY_PAGE_FAQS[slug] || []), ...(TUITION_PAGE_FAQS[slug] || []), ...(BOARD_CLASS_FAQS[slug] || [])];
   const local = CITY_PAGE_DETAILS[slug];
 
   return (
@@ -167,6 +177,17 @@ export default function TuitionLandingPage({ data }) {
             {highlights.map((h) => <li key={h.slice(0, 24)}>{h}</li>)}
           </ul>
 
+          {boardClassLinks.length > 0 && (
+            <>
+              <h2>{boardClassHeading}</h2>
+              <ul>
+                {boardClassLinks.map((p) => (
+                  <li key={p.slug}><Link to={`/${p.slug}`}>{p.navLabel} online tuition</Link></li>
+                ))}
+              </ul>
+            </>
+          )}
+
           {/* City pages: the board, the Class 10 exam name and the language
               subjects that actually differ from one city to the next. */}
           {local && (
@@ -235,6 +256,8 @@ export default function TuitionLandingPage({ data }) {
         <div className="related-links-grid">
           <RelatedLinks label={CATEGORY_LABEL.board} items={BOARD_PAGES} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.class} items={CLASS_PAGES} currentSlug={slug} />
+          <RelatedLinks label="CBSE tuition by class" items={BOARD_CLASS_PAGES.filter((p) => p.board === 'CBSE')} currentSlug={slug} />
+          <RelatedLinks label="ICSE tuition by class" items={BOARD_CLASS_PAGES.filter((p) => p.board === 'ICSE')} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.subject} items={SUBJECT_PAGES} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.country} items={COUNTRY_PAGES} currentSlug={slug} />
           <RelatedLinks label={CATEGORY_LABEL.city} items={CITY_PAGES} currentSlug={slug} />

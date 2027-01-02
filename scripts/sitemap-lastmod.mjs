@@ -72,6 +72,10 @@ function sourcesFor(urlPath) {
     // City and country pages carry their own local detail and questions.
     return [LANDING_DATA, `${FE}/data/cityPageDetails.js`, `${FE}/data/cityPageFaqs.js`];
   }
+  if (/^\/(cbse|icse)-class-\d+-online-tuition$/.test(urlPath)) {
+    // Board + class pages keep their words and questions in one file.
+    return [`${FE}/data/boardClassPages.js`];
+  }
   // Board, class and subject landing pages.
   return [LANDING_DATA, `${FE}/data/tuitionPageFaqs.js`];
 }
