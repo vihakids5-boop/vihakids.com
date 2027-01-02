@@ -31,7 +31,7 @@ const CBSE = {
     lead: 'From reading words to reading stories, and from counting to calculating.',
     opening: 'In Class 2 children move from sounding out words to reading on their own, and from counting to adding and subtracting bigger numbers. A 1-on-1 teacher makes sure neither skill is left half-learnt before Class 3.',
     covers: [
-      'Maths (Joyful Mathematics): numbers to 1,000, addition and subtraction with carrying, early multiplication, money, time and measurement.',
+      'Maths (Joyful Mathematics): numbers to 100, addition and subtraction with carrying, early multiplication, money, time and measurement.',
       'English (Mridang): reading short stories, spelling, simple grammar and writing three or four sentences.',
       'Hindi (Sarangi) and Kannada: matras, joint letters, reading short passages and dictation.',
     ],
@@ -44,7 +44,7 @@ const CBSE = {
     lead: 'Multiplication tables, first grammar rules and answering in full sentences.',
     opening: 'Class 3 is the first year with written tests in many CBSE schools. Children meet multiplication, division and grammar rules together, and are expected to write answers in full sentences. We teach each idea slowly and practise it until it is easy.',
     covers: [
-      'Maths (Maths Mela): multiplication tables, division, four-digit numbers, fractions as parts of a whole, time and money.',
+      'Maths (Maths Mela): multiplication tables, division, numbers to 1,000, fractions as parts of a whole, time and money.',
       'English (Santoor): nouns, verbs, adjectives, punctuation, comprehension passages and short paragraph writing.',
       'Hindi (Veena) and Kannada: reading lessons, question answers, grammar basics and handwriting.',
       'EVS (Our Wondrous World): plants, animals, family, food, water and the world around us.',
@@ -58,7 +58,7 @@ const CBSE = {
     lead: 'Bigger numbers, fractions and word problems that need careful reading.',
     opening: 'In Class 4 the sums get longer and the questions are hidden inside words. Many children know the method but get stuck reading the problem. Our teachers work on both: the Maths, and the habit of reading a question twice.',
     covers: [
-      'Maths (Maths Mela): large numbers, long multiplication and division, fractions, perimeter and area, and word problems.',
+      'Maths (Maths Mela): numbers to 10,000, multiplication and division, fractions, measuring length, weight and capacity, time, and word problems.',
       'English (Santoor): tenses, comprehension, letter writing and paragraph writing.',
       'Hindi (Veena) and Kannada: grammar, unseen passages, question answers and composition.',
       'EVS (Our Wondrous World): maps and directions, living things, food, water and our surroundings.',
@@ -68,23 +68,23 @@ const CBSE = {
   },
   5: {
     titleTail: 'Maths and English',
-    desc: 'Live 1-on-1 online tuition for CBSE Class 5 in Maths, English, Hindi, Kannada and EVS. Decimals, fractions and grammar made clear before middle school.',
-    lead: 'The last primary year: getting fractions, decimals and grammar solid before Class 6.',
-    opening: 'Class 5 decides how comfortable a child will be in middle school. Fractions, decimals and grammar taught this year are used in every class after it. We find the gaps left from earlier classes, close them, and then move ahead with the school.',
+    desc: 'Live 1-on-1 online tuition for CBSE Class 5 in Maths, English, Hindi, Kannada and EVS. Fractions, factors and grammar made clear before middle school.',
+    lead: 'The last primary year: getting fractions, multiplication and grammar solid before Class 6.',
+    opening: 'Class 5 decides how comfortable a child will be in middle school. Fractions, multiplication and division, and grammar taught this year are used in every class after it. We find the gaps left from earlier classes, close them, and then move ahead with the school.',
     covers: [
-      'Maths (Maths Mela): fractions and decimals, factors and multiples, area and volume, angles and data handling.',
+      'Maths (Maths Mela): large numbers, fractions, factors and multiples, angles, area and perimeter, weight and capacity, time and data handling.',
       'English (Santoor): grammar, comprehension, essay and letter writing, and vocabulary.',
       'Hindi (Veena) and Kannada: grammar, composition and reading practice.',
       'EVS (Our Wondrous World): the body, plants and animals, weather, and how things work, as a base for Class 6 Science.',
     ],
     q: 'Can you prepare my child for Class 6 before the year ends?',
-    a: 'Yes. Once the Class 5 portion is steady, the teacher introduces Class 6 ideas such as integers and basic algebra in the last term.',
+    a: 'Yes. Once the Class 5 portion is steady, the teacher introduces Class 6 ideas such as integers and number patterns in the last term.',
   },
   6: {
     titleTail: 'Maths and Science',
     desc: '1-on-1 online tuition for CBSE Class 6 Maths, Science, English, Hindi and Kannada. A smooth move into middle school with NCERT-based lessons. Free demo.',
     lead: 'A smooth move into middle school, with Science as a full subject for the first time.',
-    opening: 'Class 6 brings a new textbook style, more subjects and longer answers. Science becomes a subject of its own and Maths introduces integers and algebra. Our teachers help your child settle into the new pace in the first term itself.',
+    opening: 'Class 6 brings a new textbook style, more subjects and longer answers. Science becomes a subject of its own and Maths introduces integers and number patterns. Our teachers help your child settle into the new pace in the first term itself.',
     covers: [
       'Maths (Ganita Prakash): number patterns, integers, fractions, lines and angles, perimeter and area, symmetry and data handling.',
       'Science (Curiosity): living things, food and health, materials, magnets, measurement, temperature and water.',
@@ -101,7 +101,7 @@ const CBSE = {
     lead: 'Algebra, geometry and real Science concepts, taught one child at a time.',
     opening: 'Class 7 Maths and Science are where many children first say “I don’t understand”. Algebra uses letters for numbers, and Science moves to circuits, acids and life processes. A 1-on-1 teacher can stop at the exact step that is unclear.',
     covers: [
-      'Maths (Ganita Prakash): fractions and decimals, integers, algebraic expressions, parallel lines, triangles, and ratio and percentage problems.',
+      'Maths (Ganita Prakash): large numbers, fractions and decimals, integers, algebraic expressions, simple equations, parallel lines, triangles and congruence.',
       'Science (Curiosity): acids and bases, electric circuits, metals and non-metals, life processes in plants and animals, heat, light and motion.',
       'English (Poorvi): essay, letter and story writing, grammar and unseen passages.',
       'Hindi (Malhar) and Kannada: grammar, essay and letter writing in the exam format.',
@@ -113,9 +113,9 @@ const CBSE = {
     titleTail: 'Maths and Science',
     desc: '1-on-1 online tuition for CBSE Class 8 Maths, Science, English, Hindi and Kannada. Strong basics and CBSE-style practice before Class 9. Free demo class.',
     lead: 'The year to make basics strong before the board-exam classes begin.',
-    opening: 'What a child learns in Class 8 is assumed in Class 9 and 10. Linear equations, exponents, force and chemical change all return in harder form. From this class we add CBSE-style test practice, so writing full, well-set answers becomes a habit.',
+    opening: 'What a child learns in Class 8 is assumed in Class 9 and 10. Exponents, algebraic identities, force and the nature of matter all return in harder form. From this class we add CBSE-style test practice, so writing full, well-set answers becomes a habit.',
     covers: [
-      'Maths (Ganita Prakash): rational numbers, linear equations, exponents and powers, quadrilaterals, mensuration, proportion and data handling.',
+      'Maths (Ganita Prakash): squares and cubes, exponents and powers, algebraic identities, quadrilaterals, proportion and percentages, the Pythagoras theorem, area and data handling.',
       'Science (Curiosity): force and pressure, electricity, light, elements and compounds, microbes, and health.',
       'English (Poorvi): writing formats, grammar and literature answers.',
       'Hindi (Malhar) and Kannada: grammar, composition and textbook lessons.',
@@ -130,8 +130,8 @@ const CBSE = {
     lead: 'A big step up from Class 8, and the foundation for the Class 10 board exam.',
     opening: 'Class 9 is a sharp jump. Maths brings proofs and coordinate geometry, and Science splits clearly into Physics, Chemistry and Biology. Children who fall behind here struggle in Class 10, so we teach each chapter fully and test it before moving on.',
     covers: [
-      'Maths: number systems, polynomials, coordinate geometry, linear equations in two variables, triangles, circles, surface areas and volumes, and statistics.',
-      'Science: motion, force and laws of motion, gravitation, work and energy, atoms and molecules, structure of the atom, cells and tissues.',
+      'Maths (Ganita Manjari): coordinates, linear polynomials, number systems, algebraic identities, perimeter and area, probability, sequences and progressions, quadrilaterals, linear equations in two variables, surface area and volume, and statistics.',
+      'Science (Exploration): cells and tissues, motion, force and laws of motion, work and energy, mixtures and their separation, atoms and atomic structure, sound, reproduction and the diversity of living things.',
       'English: reading, writing and grammar sections, and literature answers.',
       'Hindi and Kannada: grammar, writing formats and textbook lessons.',
     ],
